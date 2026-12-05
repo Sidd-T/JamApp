@@ -76,6 +76,7 @@ export function StandardsFilter({
             onPress={() => onSearchChange('')}
             accessibilityRole="button"
             accessibilityLabel="Clear search"
+            hitSlop={{ top: 12, bottom: 12, left: 12, right: 4 }}
             className="items-center justify-center"
           >
             <Close width={18} height={18} color={filterIconColor} />
@@ -83,6 +84,7 @@ export function StandardsFilter({
         )}
         <Pressable
           onPress={() => setIsFilterModalVisible(true)}
+          hitSlop={{ top: 12, bottom: 12, left: 4, right: 12 }}
           className="flex-row items-center gap-1 pr-4"
         >
           <Filter width={20} height={20} active={activeFilterCount > 0} color={filterIconColor} />

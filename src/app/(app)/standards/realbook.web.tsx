@@ -5,7 +5,7 @@ import { RealBookScreenControls } from '@/features/standards/components/realbook
 import { useRealBookScreen } from '@/features/standards/use-realbook-screen';
 
 export default function RealBookRoute() {
-  const { title, viewerUrl, isFullscreen, toggleFullscreen, close } = useRealBookScreen();
+  const { title, scoreUrl, isFullscreen, toggleFullscreen, close } = useRealBookScreen();
 
   return (
     <View className="flex-1 bg-neutral-950">
@@ -17,10 +17,10 @@ export default function RealBookRoute() {
         onToggleFullscreen={toggleFullscreen}
       />
       <View className="flex-1 overflow-hidden">
-        {viewerUrl
+        {scoreUrl
           ? createElement('iframe', {
               title: `${title} Real Book page`,
-              src: viewerUrl,
+              src: scoreUrl,
               allowFullScreen: true,
               style: { display: 'block', width: '100%', height: '100%', border: 0 },
             })

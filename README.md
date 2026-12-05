@@ -41,9 +41,11 @@ To run the app on Android
 pnpm android
 ```
 
-## Web-only Real Book PDFs
+## Real Book scores
 
-Keep the PDF source files in `web-assets/realbooks/`. Run `pnpm run build:web` to export the web app and copy the PDFs into `dist/realbooks/`; they are then served from `/realbooks/<filename>`. The Vercel build configuration runs this command and publishes `dist`. Do not move these PDFs into Expo's `public/` or `assets/` directories, or import them from app code, because Expo includes `public/` files in native exports too.
+Real Book buttons open scores hosted at [realbook.site](https://realbook.site/scores/). The web app embeds each score page, while iOS and Android display it in a WebView and isolate the score viewport. The native app activates the site's lazy-loaded score editor before attempting to match the song's current key. If the site does not provide a readable key label, it still displays the score and warns that automatic key matching was unavailable.
+
+Scores are normally found by converting the song title to a URL slug. In `data/jazz-standards.json`, set `RealBookSlug` when a score uses a different slug, or set `HasRealBook` to `false` when no score is available; unavailable songs hide the Real Book button.
 
 ## ✍️ Obytes Documentation
 

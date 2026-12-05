@@ -21,7 +21,8 @@ export type Song = {
   id: string; // UUID for user-created songs, or title-based for jazz-standards
   Title: string;
   Composer: string;
-  RealBookPage?: number;
+  HasRealBook?: boolean;
+  RealBookSlug?: string;
   Key?: string;
   Rhythm?: string;
   TimeSignature?: string;
