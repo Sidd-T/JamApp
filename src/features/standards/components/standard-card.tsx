@@ -41,12 +41,14 @@ export function StandardCard({
                   {standard.Title}
                 </Text>
               </View>
-              <RealBookButton
-                title={standard.Title}
-                originalKey={standard.Key ?? 'C'}
-                currentKey={standard.Key ?? 'C'}
-                className="ml-2"
-              />
+              {standard.HasRealBook !== false && (
+                <RealBookButton
+                  title={standard.Title}
+                  currentKey={standard.Key ?? 'C'}
+                  realBookSlug={standard.RealBookSlug}
+                  className="ml-2"
+                />
+              )}
             </View>
             <Text className="mb-1.5 text-sm text-neutral-600 dark:text-neutral-400">
               {standard.Composer}

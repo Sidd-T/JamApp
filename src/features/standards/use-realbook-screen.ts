@@ -1,22 +1,23 @@
 import { useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
 import { useCallback } from 'react';
 import { useImmersiveMode } from '@/lib/hooks/use-is-immersive';
-import { getRealBookViewerUrl } from './realbook';
+import { normalizeKey } from './helpers/music-keys';
+import { getRealBookScoreUrl } from './realbook';
 
 export function useRealBookScreen() {
   const params = useLocalSearchParams<{
     title?: string;
-    originalKey?: string;
     currentKey?: string;
+    realBookSlug?: string;
   }>();
   const title = String(params.title ?? '');
-  const originalKey = String(params.originalKey ?? 'C');
-  const currentKey = String(params.currentKey ?? originalKey);
+  const currentKey = normalizeKey(String(params.currentKey ?? 'C'));
+  const realBookSlug = String(params.realBookSlug ?? '');
   const router = useRouter();
   const isFullscreen = useImmersiveMode(state => state.isImmersive);
   const toggleFullscreen = useImmersiveMode(state => state.toggle);
   const showAppChrome = useImmersiveMode(state => state.show);
-  const viewerUrl = getRealBookViewerUrl(title, originalKey, currentKey);
+  const scoreUrl = getRealBookScoreUrl(title, realBookSlug);
 
   useFocusEffect(
     useCallback(() => {
@@ -27,7 +28,8 @@ export function useRealBookScreen() {
 
   return {
     title,
-    viewerUrl,
+    currentKey,
+    scoreUrl,
     isFullscreen,
     toggleFullscreen,
     close: () => router.back(),

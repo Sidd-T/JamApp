@@ -54,7 +54,7 @@ export function TransposeControl({
       testID={testID}
     >
       <Pressable
-        className="absolute inset-0"
+        className="absolute inset-0 min-h-screen min-w-screen"
         onPress={onClose}
         accessibilityRole="button"
         accessibilityLabel="Dismiss transpose controls"

@@ -79,6 +79,7 @@ export function StandardsScreen() {
         ? (
             <FlashList
               data={filteredStandards}
+              keyboardShouldPersistTaps="handled"
               renderItem={({ item }) => (
                 <View className="px-2">
                   <StandardCard

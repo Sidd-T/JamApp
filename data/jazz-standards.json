@@ -111,8 +111,7 @@
           "Chords": "Cm7|Cm7|Abmaj7|Abmaj7"
         }
       }
-    ],
-    "RealBookPage": 138
+    ]
   },
   {
     "Title": "502 Blues",
@@ -134,8 +133,7 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 139
+    ]
   },
   {
     "Title": "A Ballad",
@@ -178,6 +176,7 @@
   },
   {
     "Title": "A Beautiful Friendship",
+    "RealBookSlug": "beautiful-friendship",
     "Composer": "Donald Kahn",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -205,6 +204,7 @@
   },
   {
     "Title": "A Blossom Fell",
+    "HasRealBook": false,
     "Composer": "Barnes-Cornelius",
     "Key": "Bb",
     "Rhythm": "Ballad",
@@ -226,6 +226,7 @@
   },
   {
     "Title": "A Certain Smile",
+    "HasRealBook": false,
     "Composer": "Fain-Webster",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -259,6 +260,7 @@
   },
   {
     "Title": "A Child Is Born",
+    "RealBookSlug": "child-is-born",
     "Composer": "Roland Hanna",
     "Key": "Bb",
     "Rhythm": "Waltz",
@@ -276,8 +278,7 @@
           "Chords": "Bbmaj7|Ebm/Bb|Bbmaj7|Ebm/Bb|Bbmaj7|D7alt|Ebmaj7|Ab7|Bb/F|Gb6|Gm7|C7|F7sus|F7"
         }
       }
-    ],
-    "RealBookPage": 76
+    ]
   },
   {
     "Title": "A Felicidade",
@@ -343,8 +344,7 @@
           "Chords": "C6|C7|Fmaj7|F#m7b5,B7b9|Em7,A7|Dm7,G7|C6|Dm7,G7"
         }
       }
-    ],
-    "RealBookPage": 137
+    ]
   },
   {
     "Title": "A Flower Is A Lovesome Thing",
@@ -478,6 +478,7 @@
   },
   {
     "Title": "A Little Tear",
+    "HasRealBook": false,
     "Composer": "Deodato-Valle",
     "Key": "Db",
     "Rhythm": "Bossa Nova",
@@ -499,6 +500,7 @@
   },
   {
     "Title": "A Lovely Way To Spend An Evening",
+    "HasRealBook": false,
     "Composer": "Jimmy McHugh",
     "Key": "F",
     "Rhythm": "Ballad",
@@ -563,8 +565,7 @@
           "Chords": "Em7b5|Em7b5|Eb7#11|Eb7#11|Dm7|Dm7|G7#11|G7#11|Gm/maj7|Gm7|Gb7#9|Gb7#9|Fmaj7|Fmaj7|Em7b5|A7b9"
         }
       }
-    ],
-    "RealBookPage": 299
+    ]
   },
   {
     "Title": "A Nightingale Sang In Berkeley Square",
@@ -603,6 +604,7 @@
   },
   {
     "Title": "A Pretty Girl Is Like A Melody",
+    "HasRealBook": false,
     "Composer": "Irving Berlin",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -778,8 +780,7 @@
           "Chords": "Fmaj7,F#07|Gm7,C7|Fmaj7,Cm7,F7,|Bbmaj7,Bbm7|Fmaj7,D7|Gm7,C7|F6,Eb7|F6"
         }
       }
-    ],
-    "RealBookPage": 389
+    ]
   },
   {
     "Title": "A Taste Of Honey",
@@ -871,6 +872,7 @@
   },
   {
     "Title": "A Weaver Of Dreams",
+    "RealBookSlug": "weaver-of-dreams",
     "Composer": "Victor Young",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -903,6 +905,7 @@
   },
   {
     "Title": "Ablution",
+    "HasRealBook": false,
     "Composer": "Lennie Tristano",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -1013,6 +1016,7 @@
   },
   {
     "Title": "Affirmation",
+    "HasRealBook": false,
     "Composer": "José Feliciano",
     "Key": "Bmin",
     "Rhythm": "Funk",
@@ -1048,8 +1052,8 @@
   },
   {
     "Title": "African Flower",
+    "HasRealBook": false,
     "Composer": "Duke Ellington",
-    "RealBookPage": 7,
     "Key": "Ebmin",
     "Rhythm": "Latin",
     "TimeSignature": "4/4",
@@ -1081,7 +1085,7 @@
     ]
   },
   {
-    "Title": "African Queen, The",
+    "Title": "African Queen",
     "Composer": "Horace Silver",
     "Key": "Cmin",
     "Rhythm": "Medium Swing",
@@ -1119,8 +1123,7 @@
           "Chords": "Fm7|Fm7|Db7#9/Ab,C7#9/G|Fm7|Fm7|Fm7|Db7#9/Ab,C7#9/G|Fm7|Eb|Eb|Db,Eb|Fm7|Eb|Eb|Db,Eb|Fm7"
         }
       }
-    ],
-    "RealBookPage": 8
+    ]
   },
   {
     "Title": "Afro Centric",
@@ -1138,6 +1141,7 @@
   },
   {
     "Title": "After You",
+    "HasRealBook": false,
     "Composer": "Cole Porter",
     "Rhythm": "Ballad",
     "TimeSignature": "4/4",
@@ -1198,6 +1202,7 @@
   {
     "Title": "Afternoon In Paris",
     "Composer": "John Lewis",
+    "Key": "C",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
     "Sections": [
@@ -1227,8 +1232,7 @@
           "Chords": "Cmaj7|Cm7,F7|Bbmaj7|Bbm7,Eb7|Abmaj7|Dm7,G7#9|Cmaj7|Dm7,G7"
         }
       }
-    ],
-    "RealBookPage": 9
+    ]
   },
   {
     "Title": "Again",
@@ -1295,11 +1299,11 @@
           "Chords": "Dm7|E7#9,A7b13|Dm7|E7#9,A7b13|Dm7|Bbmaj7|Dm7|Dm7"
         }
       }
-    ],
-    "RealBookPage": 11
+    ]
   },
   {
     "Title": "Ahmid-6",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Rhythm": "Even 8ths",
     "TimeSignature": "4/4",
@@ -1320,7 +1324,9 @@
   },
   {
     "Title": "Ain't Misbehavin'",
+    "RealBookSlug": "ain-t-misbehavin",
     "Composer": "Fats Waller",
+    "Key": "C",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
     "Sections": [
@@ -1418,8 +1424,7 @@
           "Chords": "Dbmaj7|Dm7,G7|Cm7b5|F7|Bbm7|Eb7|Abmaj7|Gm7b5,C7b9"
         }
       }
-    ],
-    "RealBookPage": 10
+    ]
   },
   {
     "Title": "Airmail Special",
@@ -1555,8 +1560,7 @@
           "Chords": "Bbmaj7|F7sus|Em7b5,Eb7|Dm7,Gm7|Em7b5,Eb7|Dm7,Gm7|C7#11|Cm7,F7sus|Bb07|F7sus|B07|Cm9|B07|Bbmaj7"
         }
       }
-    ],
-    "RealBookPage": 13
+    ]
   },
   {
     "Title": "Alfie's Theme",
@@ -1589,6 +1593,7 @@
   {
     "Title": "Alice In Wonderland",
     "Composer": "Sammy Fain",
+    "Key": "C",
     "Rhythm": "Waltz",
     "TimeSignature": "3/4",
     "Sections": [
@@ -1612,8 +1617,7 @@
           "Chords": "D7|G7|Em7|Am7|Dm7|G7|Cmaj7|Fmaj7|F#m7b5|B7b9|Em7|A7|Dm7|A7|Dm7|G7"
         }
       }
-    ],
-    "RealBookPage": 14
+    ]
   },
   {
     "Title": "All About Ronnie",
@@ -1671,6 +1675,7 @@
   },
   {
     "Title": "All At Once You Love Her",
+    "HasRealBook": false,
     "Composer": "Rodgers-Hammerstein",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -1716,8 +1721,7 @@
           "Chords": "G7|G7|G7|G7|G7|G7|G7|G7|C7/G|C7/G|C7/G|C7/G|G7|G7|G7|G7|D7#9|D7#9|Eb7#9|D7#9|G7|G7|G7|G7"
         }
       }
-    ],
-    "RealBookPage": 15
+    ]
   },
   {
     "Title": "All By Myself",
@@ -1749,8 +1753,7 @@
           "Chords": "Fmaj7|F#07|Cmaj7/G|A7|D7|G7|C6,Am7|Dm7,G7"
         }
       }
-    ],
-    "RealBookPage": 16
+    ]
   },
   {
     "Title": "All God's Chillun Got Rhythm",
@@ -1820,6 +1823,7 @@
   },
   {
     "Title": "All Of A Sudden My Heart Sings",
+    "HasRealBook": false,
     "Composer": "Herpin-Jamblan-Rome",
     "Rhythm": "Ballad",
     "TimeSignature": "4/4",
@@ -1868,8 +1872,7 @@
           "Chords": "Fmaj7|Fm6(F#07)|Em7(Cmaj7/G)|A7|Dm7|G7|C6,Eb07|Dm7,G7"
         }
       }
-    ],
-    "RealBookPage": 17
+    ]
   },
   {
     "Title": "All Of You",
@@ -1902,8 +1905,7 @@
           "Chords": "Abmaj7|Am7b5,D7b9|Gm7|C7|Fm7|Bb7|Eb6|Eb6"
         }
       }
-    ],
-    "RealBookPage": 18
+    ]
   },
   {
     "Title": "All Or Nothing At All",
@@ -1970,8 +1972,7 @@
           "Chords": "Fm7|Bbm7|Eb7|Abmaj7|Dbmaj7|Dbm/maj7|Cm7|B07|Bbm7|Eb7|Abmaj7|Gm7b5,C7b9"
         }
       }
-    ],
-    "RealBookPage": 19
+    ]
   },
   {
     "Title": "All The Way",
@@ -1996,6 +1997,7 @@
   },
   {
     "Title": "All Through The Day",
+    "HasRealBook": false,
     "Composer": "Kern-Hammerstein",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -2259,8 +2261,7 @@
           "Chords": "Gm7|Eb7|Fmaj7|G7|Gm7|C7|F6|C7"
         }
       }
-    ],
-    "RealBookPage": 20
+    ]
   },
   {
     "Title": "Always And Forever",
@@ -2407,8 +2408,7 @@
           "Chords": "G7b9sus|Ebmaj7/G"
         }
       }
-    ],
-    "RealBookPage": 23
+    ]
   },
   {
     "Title": "And On The Third Day",
@@ -2498,8 +2498,7 @@
           "Chords": "Cm,,D7,Db7(G7)|Cm,Ab7|Cm,Am7b5|Dm7b5,G7b9|Cm,,D7,Db7(G7)|Cm,A7alt|Ab7,G7b9|Cm,,(Dm7b5),(G7)"
         }
       }
-    ],
-    "RealBookPage": 25
+    ]
   },
   {
     "Title": "Anthropology",
@@ -2534,8 +2533,7 @@
           "Chords": "Bbmaj7,G7|Cm7,F7|Dm7,G7|Cm7,F7|Fm7,Bb7|Eb7,Ab7|Cm7,F7|Bb6"
         }
       }
-    ],
-    "RealBookPage": 26
+    ]
   },
   {
     "Title": "Anything Goes",
@@ -2579,6 +2577,7 @@
   },
   {
     "Title": "April",
+    "HasRealBook": false,
     "Composer": "Lennie Tristano",
     "Key": "G",
     "Rhythm": "Medium Up Swing",
@@ -2634,11 +2633,11 @@
           "Chords": "G7b9sus|Cmaj7|Em7b5|A7b9|D7|Dm7b5,G7|C6|C6"
         }
       }
-    ],
-    "RealBookPage": 29
+    ]
   },
   {
     "Title": "April Joy",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "F",
     "Rhythm": "Even 8ths",
@@ -2656,11 +2655,11 @@
           "Chords": "Dm|Bbmaj7#11|Am7|Am7|Bbmaj7|Bb/C|Fmaj7|Bbmaj7|Bbmaj7,Am7|Bbmaj7,Bb/C|Fmaj7|Bbmaj7|Em7b5|A7b9sus|D7sus|D7sus"
         }
       }
-    ],
-    "RealBookPage": 30
+    ]
   },
   {
     "Title": "April Skies",
+    "HasRealBook": false,
     "Composer": "Buddy Collette",
     "Key": "G",
     "Rhythm": "Medium Up Swing",
@@ -2715,6 +2714,7 @@
   },
   {
     "Title": "Armageddon",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Key": "Bbmin",
     "Rhythm": "Medium Swing",
@@ -2744,8 +2744,7 @@
           "Chords": "Bbm7|B7"
         }
       }
-    ],
-    "RealBookPage": 33
+    ]
   },
   {
     "Title": "Armando's Rhumba",
@@ -2939,11 +2938,11 @@
           "Chords": "F7|Bb7|F7|Cm7,F7|Bb7|B07|F7|Am7,D7|Gm7|C7|F7,D7|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 34
+    ]
   },
   {
     "Title": "Autumn In New York",
+    "RealBookSlug": "autumn-in-ny",
     "Composer": "Vernon Duke",
     "Key": "F",
     "Rhythm": "Ballad",
@@ -2973,8 +2972,7 @@
           "Chords": "Fm7,C7b9|Fm7,,Ebm7,Ab7|Dbmaj7,Ab7|Dbmaj7,Db7|Gm7,Am7|Bbm6,C7b9|Fm|Fm,D7b9"
         }
       }
-    ],
-    "RealBookPage": 35
+    ]
   },
   {
     "Title": "Autumn Leaves",
@@ -3002,8 +3000,7 @@
           "Chords": "Am7b5|D7b13|Gm7,Gb7|Fm7,E7|Am7b5|D7b13|Gm6|Gm6"
         }
       }
-    ],
-    "RealBookPage": 36
+    ]
   },
   {
     "Title": "Autumn Nocturne",
@@ -3062,6 +3059,7 @@
   },
   {
     "Title": "Ba-lue Bolivar Ba-lues-are",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -3098,6 +3096,7 @@
   },
   {
     "Title": "Backstage Sally",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Key": "Fmin",
     "Rhythm": "Medium Swing",
@@ -3112,6 +3111,7 @@
   },
   {
     "Title": "Bags and Trane",
+    "HasRealBook": false,
     "Composer": "Milt Jackson",
     "Key": "Cmin",
     "Rhythm": "Medium Swing",
@@ -3140,6 +3140,7 @@
   },
   {
     "Title": "Balance, The",
+    "HasRealBook": false,
     "Composer": "Dave Holland",
     "Key": "Gmin",
     "Rhythm": "Even 16ths",
@@ -3155,6 +3156,7 @@
   },
   {
     "Title": "Ballad For Very Tired And Very Sad Lotus Eaters",
+    "HasRealBook": false,
     "Composer": "Billy Strayhorn",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -3190,6 +3192,7 @@
   },
   {
     "Title": "Ballade",
+    "HasRealBook": false,
     "Composer": "Charlie Parker",
     "Key": "F",
     "Rhythm": "Ballad",
@@ -3287,6 +3290,7 @@
   },
   {
     "Title": "Bark For Barksdale",
+    "HasRealBook": false,
     "Composer": "Gerry Mulligan",
     "Key": "F",
     "Rhythm": "Up Tempo Swing",
@@ -3342,6 +3346,7 @@
   },
   {
     "Title": "Bat, The",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "G",
     "Rhythm": "Ballad",
@@ -3407,6 +3412,7 @@
   },
   {
     "Title": "Be Careful It's My Heart",
+    "HasRealBook": false,
     "Composer": "Irving Berlin",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -3473,6 +3479,7 @@
   },
   {
     "Title": "Be-Bop",
+    "RealBookSlug": "bebop",
     "Composer": "Dizzy Gillespie",
     "Key": "Fmin",
     "Rhythm": "Up Tempo Swing",
@@ -3534,8 +3541,7 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 37
+    ]
   },
   {
     "Title": "Beauty And The Beast",
@@ -3571,11 +3577,11 @@
           "Chords": "F13|F13|F13|F13"
         }
       }
-    ],
-    "RealBookPage": 38
+    ]
   },
   {
     "Title": "Begin The Beguine",
+    "RealBookSlug": "begin-the-begine",
     "Composer": "Cole Porter",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -3616,6 +3622,7 @@
   },
   {
     "Title": "Bein' Green",
+    "HasRealBook": false,
     "Composer": "Joe Raposo",
     "Key": "Bb",
     "Rhythm": "Even 8ths",
@@ -3665,6 +3672,7 @@
   },
   {
     "Title": "Benny's Tune",
+    "HasRealBook": false,
     "Composer": "Lionel Loueke",
     "Key": "Db",
     "Rhythm": "Afro",
@@ -3810,11 +3818,11 @@
           "Chords": "Eb7|Ab7|Eb7|Eb7|Ab7|Ab7|Eb7|Eb7|Bb7|Ab7|Eb7|Bb7"
         }
       }
-    ],
-    "RealBookPage": 39
+    ]
   },
   {
-    "Title": "Best Is Yet To Come (Page 1), The",
+    "Title": "Best Is Yet To Come, The",
+    "RealBookSlug": "the-best-is-yet-to-come",
     "Composer": "Cy Coleman",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -3849,40 +3857,8 @@
     ]
   },
   {
-    "Title": "Best Is Yet To Come (Page 2), The",
-    "Composer": "Cy Coleman",
-    "Key": "Ab",
-    "Rhythm": "Medium Swing",
-    "TimeSignature": "4/4",
-    "Sections": [
-      {
-        "Label": "C",
-        "MainSegment": {
-          "Chords": "Fm,Db7/F|Fm6,Db7/F|Fm,Db7/F|Fm6,Eb7|Ab7,D7#11|Db7,Eb7b9|Ab13|G7b9b13,C7b9"
-        }
-      },
-      {
-        "Label": "C",
-        "MainSegment": {
-          "Chords": "Fm6|Db9|Fm6|Db9|Fm6|Db9|Bb7sus|Bb7"
-        }
-      },
-      {
-        "Label": "D",
-        "MainSegment": {
-          "Chords": "Ebm7,Fm7|Gb6,Ab7|Db6,Ebm7|E07,Db6/F|Ebm7,Fm7|Gb6,Ab7|Db6|E13"
-        }
-      },
-      {
-        "Label": "A",
-        "MainSegment": {
-          "Chords": "Amaj7,A7|A6,,Aaug,A|F#7|F#7|B7|E7|A6|A6"
-        }
-      }
-    ]
-  },
-  {
     "Title": "Best Thing For You Is Me, The",
+    "RealBookSlug": "the-best-thing-for-you",
     "Composer": "Irving Berlin",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -3937,6 +3913,7 @@
   },
   {
     "Title": "Better Days Ahead",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Rhythm": "Samba",
     "TimeSignature": "4/4",
@@ -3974,6 +3951,7 @@
   },
   {
     "Title": "Better Git It In Your Soul",
+    "HasRealBook": false,
     "Composer": "Charles Mingus",
     "Key": "F",
     "Rhythm": "Up Tempo Swing",
@@ -4005,11 +3983,11 @@
           "Chords": "F7|Bb7|F7|Bb7|F7|Bb7|Gm7|C7|F7,C7|F7"
         }
       }
-    ],
-    "RealBookPage": 40
+    ]
   },
   {
     "Title": "Better Than Anything",
+    "HasRealBook": false,
     "Composer": "Loughborough-Wheat",
     "Key": "D",
     "Rhythm": "Waltz",
@@ -4114,6 +4092,7 @@
   },
   {
     "Title": "Beyond The Sea",
+    "RealBookSlug": "beyond-the-sea-la-mer",
     "Composer": "Charles Trenet",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -4187,11 +4166,11 @@
           "Chords": "Gmaj7,Em7|Am7,D7|Gmaj7,Em7|Am7,D7|G,G7/B|C,C#07|G/D,E7|Am7,D7"
         }
       }
-    ],
-    "RealBookPage": 41
+    ]
   },
   {
     "Title": "Bill Bailey, Won't You Please Come Home",
+    "RealBookSlug": "bill-bailey",
     "Composer": "Hughie Cannon",
     "Key": "G",
     "Rhythm": "Medium Up Swing",
@@ -4313,6 +4292,7 @@
   },
   {
     "Title": "Birth Of The Blues, The",
+    "RealBookSlug": "birth-of-the-blues",
     "Composer": "Ray Henderson",
     "Rhythm": "Slow Swing",
     "TimeSignature": "4/4",
@@ -4410,6 +4390,7 @@
   },
   {
     "Title": "Black Butterfly",
+    "HasRealBook": false,
     "Composer": "Ellington-Carruthers-Mills",
     "Key": "F",
     "Rhythm": "Slow Swing",
@@ -4468,8 +4449,7 @@
           "Chords": "C7#9,Db7#9|C7#9,Db7#9|C7#9,Db7#9|C7#9,Db7#9|F7|F7|C7#9,Db7#9|C7#9,A7b5b9|Dm7|G7sus|C7#9,Db7#9|C7#9,Db7#9"
         }
       }
-    ],
-    "RealBookPage": 42
+    ]
   },
   {
     "Title": "Black Narcissus",
@@ -4496,8 +4476,7 @@
           "Chords": "Ebmaj7#11|Fmaj7#11|Bbmaj7#11|Cmaj7#11|Ebmaj7#11|Fmaj7#11,Bbmaj7#11|Gmaj7#11,Abmaj7#11|Bb,Cmaj7#11"
         }
       }
-    ],
-    "RealBookPage": 44
+    ]
   },
   {
     "Title": "Black Nile",
@@ -4538,11 +4517,11 @@
           "Chords": "Dm6|Eb7|Dm6|Cm7,F7|Bbmaj7|A7b13|Dm6|Eb7"
         }
       }
-    ],
-    "RealBookPage": 45
+    ]
   },
   {
     "Title": "Blackberry Winter",
+    "HasRealBook": false,
     "Composer": "Alec Wilder",
     "Key": "F",
     "Rhythm": "Ballad",
@@ -4729,8 +4708,7 @@
           "Chords": "Cm7|Cm7|Fm7|Fm7|Dm7b5|G7b9|Cm7|Cm7|Ebm7|Ab7|Dbmaj7|Dbmaj7|Dm7b5|G7b9|Cm7|Dm7b5,G7b9"
         }
       }
-    ],
-    "RealBookPage": 47
+    ]
   },
   {
     "Title": "Blue Champagne",
@@ -4803,8 +4781,7 @@
           "Chords": "Gm6|A7#9|Dm6|Dm6"
         }
       }
-    ],
-    "RealBookPage": 48
+    ]
   },
   {
     "Title": "Blue Lou",
@@ -4854,8 +4831,7 @@
           "Chords": "Bb7|Eb7|Bb7|Bb7|Eb7|Eb7|Bb7|Bb7|F7|F7|Bb7|Bb7"
         }
       }
-    ],
-    "RealBookPage": 49
+    ]
   },
   {
     "Title": "Blue Moon",
@@ -4893,6 +4869,7 @@
   },
   {
     "Title": "Blue Room, The",
+    "RealBookSlug": "blue-room",
     "Composer": "Richard Rodgers",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -4924,8 +4901,7 @@
           "Chords": "F6,Dm7|Gm7,C7|Am7,Dm7|Gm7,C7|Cm7,F7|Bbmaj7,Eb7|F6/A,Ab0,Gm7,C7|F6,C7"
         }
       }
-    ],
-    "RealBookPage": 50
+    ]
   },
   {
     "Title": "Blue Silver",
@@ -4990,6 +4966,7 @@
   },
   {
     "Title": "Blue Sphere",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -5004,6 +4981,7 @@
   },
   {
     "Title": "Blue Turning Grey Over You",
+    "RealBookSlug": "blue-turning-gray-over-you",
     "Composer": "Fats Waller",
     "Key": "Bb",
     "Rhythm": "Slow Swing",
@@ -5074,6 +5052,7 @@
   },
   {
     "Title": "Bluehawk",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -5088,6 +5067,7 @@
   },
   {
     "Title": "Blues Five Spot",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -5112,11 +5092,11 @@
           "Chords": "Fmaj7|Em7b5,A7b9|Dm7,G7(Db7)|Cm7,F7|Bb7|Bbm7,Eb7|Am7,D7|Abm7,Db7|Gm7|C7|Am7,Dm7|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 52
+    ]
   },
   {
     "Title": "Blues For Wood",
+    "HasRealBook": false,
     "Composer": "Woody Shaw",
     "Key": "Fmin",
     "Rhythm": "Up Tempo Swing",
@@ -5220,8 +5200,7 @@
           "Chords": "Bbmaj7|Bbmaj7|Am7b5|D7b9|Gm7|C7|Fm7|Bb7|Ebmaj7|Ebmaj7|Ebm7|Ab7|Dbmaj7|Dbmaj7|C#m7|F#7|Bmaj7|Bmaj7|Cm7|F7|Dm7|G7|Cm7|F7"
         }
       }
-    ],
-    "RealBookPage": 53
+    ]
   },
   {
     "Title": "Body And Soul",
@@ -5255,8 +5234,7 @@
           "Chords": "Ebm7,Bb7b13|Ebm7,Ab7|Dbmaj7,Gb7|Fm7,E07|Ebm7,Ebm7/Db|Cm7b5,F7b9|Bbm7,,Ebm7,Ab7|Db6,Gb7,Fm7b5,Bb7"
         }
       }
-    ],
-    "RealBookPage": 54
+    ]
   },
   {
     "Title": "Bohemia After Dark",
@@ -5324,6 +5302,7 @@
   },
   {
     "Title": "Boo Boo's Birthday",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -5345,6 +5324,7 @@
   },
   {
     "Title": "Booker's Waltz",
+    "HasRealBook": false,
     "Composer": "Booker Little",
     "Key": "Ab",
     "Rhythm": "Waltz",
@@ -5383,8 +5363,7 @@
           "Chords": "Gm7,Fmaj7|Gm7,C7|Fmaj7|Cm7,F7#5|Bbmaj7|Gm7/C|Gm7/C,C7sus|Fmaj7#11"
         }
       }
-    ],
-    "RealBookPage": 55
+    ]
   },
   {
     "Title": "Born To Be Blue",
@@ -5422,6 +5401,7 @@
   },
   {
     "Title": "Bossa Antigua",
+    "HasRealBook": false,
     "Composer": "Paul Desmond",
     "Key": "Ab",
     "Rhythm": "Bossa Nova",
@@ -5538,6 +5518,7 @@
   },
   {
     "Title": "Bourbon Street Parade",
+    "RealBookSlug": "bourbone-street-parade",
     "Composer": "Paul Barbarin",
     "Key": "Ab",
     "Rhythm": "Medium Up Swing",
@@ -5630,6 +5611,7 @@
   },
   {
     "Title": "Brazilian Like",
+    "RealBookSlug": "brazilian-like-3",
     "Composer": "Michel Petrucciani",
     "Key": "Bbmin",
     "Rhythm": "Bossa Nova",
@@ -5650,6 +5632,7 @@
   },
   {
     "Title": "Brazilian Suite",
+    "HasRealBook": false,
     "Composer": "Michel Petrucciani",
     "Key": "Bbmin",
     "Rhythm": "Bossa Nova",
@@ -5723,6 +5706,7 @@
   },
   {
     "Title": "Bright Boy",
+    "HasRealBook": false,
     "Composer": "John Bright",
     "Key": "Eb",
     "Rhythm": "Medium Up Swing",
@@ -5763,6 +5747,7 @@
   },
   {
     "Title": "Bright Mississippi",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Ab",
     "Rhythm": "Up Tempo Swing",
@@ -5786,6 +5771,7 @@
   },
   {
     "Title": "Bright Size Life",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "D",
     "Rhythm": "Even 8ths",
@@ -5814,11 +5800,11 @@
           "Chords": "Gmaj7|Gmaj7|Bbmaj7#11/A|Bbmaj7#11/A|D|D/C|A7|Dmaj7"
         }
       }
-    ],
-    "RealBookPage": 56
+    ]
   },
   {
     "Title": "Brilliant Corners",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -5883,8 +5869,7 @@
           "Chords": "Bbmaj7|Bbmaj7|Eb7|Eb7|Cm7|F7|Bb6|Bb6"
         }
       }
-    ],
-    "RealBookPage": 58
+    ]
   },
   {
     "Title": "Brother Can You Spare A Dime",
@@ -5937,6 +5922,7 @@
   },
   {
     "Title": "Brotherhood Of Man",
+    "HasRealBook": false,
     "Composer": "Frank Loesser",
     "Key": "Eb",
     "Rhythm": "Medium Up Swing",
@@ -5958,6 +5944,7 @@
   },
   {
     "Title": "Bud Powell",
+    "HasRealBook": false,
     "Composer": "Chick Corea",
     "Key": "F",
     "Rhythm": "Medium Up Swing",
@@ -6032,6 +6019,7 @@
   },
   {
     "Title": "Bunko",
+    "HasRealBook": false,
     "Composer": "Lennie Niehaus",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -6089,8 +6077,7 @@
           "Chords": "D7,D7/C|Bm7,Em7|Am7,,F#m7b5,B7|Em7,F7|Bm7,E7|Am7,D7|G6,Em7|Am7,D7"
         }
       }
-    ],
-    "RealBookPage": 59
+    ]
   },
   {
     "Title": "But Not For Me",
@@ -6127,6 +6114,7 @@
   },
   {
     "Title": "Butch And Butch",
+    "HasRealBook": false,
     "Composer": "Oliver Nelson",
     "Key": "G",
     "Rhythm": "Medium Up Swing",
@@ -6149,6 +6137,7 @@
   },
   {
     "Title": "Butterfly",
+    "HasRealBook": false,
     "Composer": "Herbie Hancock",
     "Key": "Fmin",
     "Rhythm": "Funk",
@@ -6197,11 +6186,11 @@
           "Chords": "Amaj7#11"
         }
       }
-    ],
-    "RealBookPage": 60
+    ]
   },
   {
     "Title": "Butterfly Dreams",
+    "HasRealBook": false,
     "Composer": "Stanley Clarke",
     "Rhythm": "Waltz",
     "TimeSignature": "3/4",
@@ -6251,6 +6240,7 @@
   },
   {
     "Title": "Bye Bye Baby",
+    "HasRealBook": false,
     "Composer": "Jule Styne",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -6341,6 +6331,7 @@
   },
   {
     "Title": "Bye-Ya",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -6580,8 +6571,7 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 64
+    ]
   },
   {
     "Title": "Can't Help Lovin' Dat Man",
@@ -6616,8 +6606,7 @@
           "Chords": "Ebmaj7,Cm7|Fm7,Bb7|Ebmaj7,,Bbm7,Eb7|Ab6,Db7|Gm7,Cm7|B7,Bb7|Eb6|Fm7,Bb7"
         }
       }
-    ],
-    "RealBookPage": 65
+    ]
   },
   {
     "Title": "Can't We Be Friends",
@@ -6705,6 +6694,7 @@
   },
   {
     "Title": "Captain Marvel",
+    "HasRealBook": false,
     "Composer": "Chick Corea",
     "Rhythm": "Samba",
     "TimeSignature": "4/4",
@@ -6739,8 +6729,7 @@
           "Chords": "Ebmaj7|Ebmaj7,Em|Em|Em,Cm7/F|Cm7/F|Cm7/F||,F,Gm,"
         }
       }
-    ],
-    "RealBookPage": 67
+    ]
   },
   {
     "Title": "Caravan",
@@ -6793,6 +6782,7 @@
   },
   {
     "Title": "Celia",
+    "HasRealBook": false,
     "Composer": "Bud Powell",
     "Key": "Bb",
     "Rhythm": "Up Tempo Swing",
@@ -6841,6 +6831,7 @@
   },
   {
     "Title": "Central Park West",
+    "HasRealBook": false,
     "Composer": "John Coltrane",
     "Key": "B",
     "Rhythm": "Ballad",
@@ -6851,8 +6842,7 @@
           "Chords": "Bmaj7,,Em7,A7|Dmaj7,,Bbm7,Eb7|Abmaj7,,Gm7,C7|Fmaj7,,C#m7,F#7|Bmaj7,,Em7,A7|Dmaj7,,C#m7,F#7|Bmaj7|C#m7/B|Bmaj7|C#m7/B,,C#m7,F#7"
         }
       }
-    ],
-    "RealBookPage": 68
+    ]
   },
   {
     "Title": "Ceora",
@@ -6885,8 +6875,7 @@
           "Chords": "Bbm7|Eb7|Cm7b5|F7#9|Bbm7|Eb7|Abmaj7|Bbm7,Eb7"
         }
       }
-    ],
-    "RealBookPage": 69
+    ]
   },
   {
     "Title": "Chameleon",
@@ -6954,6 +6943,7 @@
   },
   {
     "Title": "Charleston",
+    "HasRealBook": false,
     "Composer": "James Johnson",
     "Key": "Bb",
     "Rhythm": "Medium Up Swing",
@@ -6987,6 +6977,7 @@
   },
   {
     "Title": "Chase, The",
+    "HasRealBook": false,
     "Composer": "Dexter Gordon",
     "Key": "Bb",
     "Rhythm": "Medium Up Swing",
@@ -7015,6 +7006,7 @@
   },
   {
     "Title": "Chasin' The Trane",
+    "HasRealBook": false,
     "Composer": "John Coltrane",
     "Key": "F",
     "Rhythm": "Up Tempo Swing",
@@ -7064,6 +7056,7 @@
   },
   {
     "Title": "Cheers",
+    "HasRealBook": false,
     "Composer": "Howard McGhee",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -7099,6 +7092,7 @@
   },
   {
     "Title": "Cheese Cake",
+    "RealBookSlug": "cheesecake",
     "Composer": "Dexter Gordon",
     "Key": "Cmin",
     "Rhythm": "Medium Up Swing",
@@ -7128,6 +7122,7 @@
   },
   {
     "Title": "Cheetah",
+    "HasRealBook": false,
     "Composer": "Kenny Burrell",
     "Key": "Bb",
     "Rhythm": "Up Tempo Swing",
@@ -7168,6 +7163,7 @@
   },
   {
     "Title": "Chega De Saudade (No More Blues)",
+    "HasRealBook": false,
     "Composer": "Antonio-Carlos Jobim",
     "Key": "Dmin",
     "Rhythm": "Bossa Nova",
@@ -7203,8 +7199,7 @@
           "Chords": "Dmaj7|Bm7|E7|E7|F#7|F#7|Bm7,Bbm7|Am7,D7|Gmaj7|Gm7|F#m7|B7|E7|A7|F#m7|B7|E7|A7|D6|A7"
         }
       }
-    ],
-    "RealBookPage": 71
+    ]
   },
   {
     "Title": "Chelsea Bridge",
@@ -7232,8 +7227,7 @@
           "Chords": "Bbm/maj7|Abm/maj7|Bbm/maj7,Abm/maj7|Bb7|Ebm7|Ab7|Db6|Db6,C7,B7,"
         }
       }
-    ],
-    "RealBookPage": 73
+    ]
   },
   {
     "Title": "Cherokee",
@@ -7262,8 +7256,7 @@
           "Chords": "C#m7|F#7|Bmaj7|Bmaj7|Bm7|E7|Amaj7|Amaj7|Am7|D7|Gmaj7|Gmaj7|Gm7|C7|Cm7|F7#5"
         }
       }
-    ],
-    "RealBookPage": 74
+    ]
   },
   {
     "Title": "Cheryl",
@@ -7312,6 +7305,7 @@
   },
   {
     "Title": "Chicken, The",
+    "HasRealBook": false,
     "Composer": "Pee-Wee Ellis",
     "Key": "Bb",
     "Rhythm": "Funk",
@@ -7334,6 +7328,7 @@
   },
   {
     "Title": "Children Of The Night",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Key": "Cmin",
     "Rhythm": "Medium Swing",
@@ -7440,6 +7435,7 @@
   },
   {
     "Title": "Cold Duck Time",
+    "HasRealBook": false,
     "Composer": "Eddie Harris",
     "Key": "F",
     "Rhythm": "Rock Pop",
@@ -7455,6 +7451,7 @@
   },
   {
     "Title": "Come Back To Me",
+    "HasRealBook": false,
     "Composer": "Alan Lerner, Burton Lane",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -7568,8 +7565,7 @@
           "Chords": "F7|Eb7#11|F7,Gb7|G7|Cm7|F7|Bb,Eb6/Bb|Bb07,Bb6"
         }
       }
-    ],
-    "RealBookPage": 79
+    ]
   },
   {
     "Title": "Comes Love",
@@ -7652,8 +7648,7 @@
           "Chords": "Emaj7,G#7/D#|C#m7,B7|Bb7|Ebmaj7,,Ebm7,Ab7|Dbmaj7,F7/C|Bbm7,Ab7|G7|Cmaj7"
         }
       }
-    ],
-    "RealBookPage": 81
+    ]
   },
   {
     "Title": "Conception",
@@ -7681,11 +7676,11 @@
           "Chords": "Ebm7b5|Ab7b9|Dbmaj7,Bm7|Amaj7,Abmaj7|Abm7,Db7|Gb7,F7|Bb7,A7|Ab7,G7|F#m7,B7|Emaj7,Amaj7|Ebm7,Ab7|Dbmaj7"
         }
       }
-    ],
-    "RealBookPage": 83
+    ]
   },
   {
     "Title": "Conference Of The Birds",
+    "HasRealBook": false,
     "Composer": "Dave Holland",
     "Key": "F",
     "Rhythm": "Even 8ths",
@@ -7745,11 +7740,11 @@
           "Chords": "Fmaj7|Em7b5,A7b9|Dm7,G7|Cm7,F7|Bb7|Am7,D7|Gm7,C7|Fmaj7,C7"
         }
       }
-    ],
-    "RealBookPage": 84
+    ]
   },
   {
     "Title": "Contemplation",
+    "HasRealBook": false,
     "Composer": "McCoy Tyner",
     "Key": "Cmin",
     "Rhythm": "Waltz",
@@ -7760,11 +7755,11 @@
           "Chords": "Cm7|Cm7|Cm7|Cm7|Cm7|Cm7|Cm7|Cm7|Abmaj7#11|Abmaj7#11|Abmaj7#11|Abmaj7#11|G7b9|G7b9|G7b9|G7b9"
         }
       }
-    ],
-    "RealBookPage": 85
+    ]
   },
   {
     "Title": "Continuum",
+    "HasRealBook": false,
     "Composer": "Jaco Pastorius",
     "Key": "E",
     "Rhythm": "Funk",
@@ -7788,6 +7783,7 @@
   },
   {
     "Title": "Cool One, The",
+    "HasRealBook": false,
     "Composer": "Benny Golson",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -7851,6 +7847,7 @@
   },
   {
     "Title": "Coral",
+    "HasRealBook": false,
     "Composer": "Keith Jarrett",
     "Key": "Cmin",
     "Rhythm": "Ballad",
@@ -7861,8 +7858,7 @@
           "Chords": "Cm7,F7|D/Bb,Bbmaj7|Am7b5,D7b9|Gm7,C7|Bmaj7,F#maj7/A#|G#m7,Bmaj7/F#|Gbmaj9#11,Gb7sus|Fm11,Dm7b5,G7b9,"
         }
       }
-    ],
-    "RealBookPage": 86
+    ]
   },
   {
     "Title": "Corcovado",
@@ -7903,6 +7899,7 @@
   },
   {
     "Title": "Core, The",
+    "HasRealBook": false,
     "Composer": "Freddie Hubbard",
     "Key": "Ebmin",
     "Rhythm": "Up Tempo Swing",
@@ -7917,6 +7914,7 @@
   },
   {
     "Title": "Cottage For Sale",
+    "RealBookSlug": "a-cottage-for-sale",
     "Composer": "Willard Robison",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -7983,11 +7981,11 @@
           "Chords": "Bb6,Gm7|Cm7,F7|Dm7,G7|Cm7,F7|Bb6,Bb7/D|Eb6,E07|Bb6/F,Gm7|F7,Bb6"
         }
       }
-    ],
-    "RealBookPage": 87
+    ]
   },
   {
     "Title": "Could It Be You",
+    "HasRealBook": false,
     "Composer": "Cole Porter",
     "Key": "Bb",
     "Rhythm": "Ballad",
@@ -8007,8 +8005,7 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 88
+    ]
   },
   {
     "Title": "Countdown",
@@ -8028,11 +8025,11 @@
           "Chords": "Em7,F7|Bbmaj7,Db7|Gbmaj7,F7|Bbmaj7,A7|Dmaj7,Bbmaj7|Gbmaj7,Dmaj7|Bbmaj7,Gbmaj7|Dmaj7"
         }
       }
-    ],
-    "RealBookPage": 89
+    ]
   },
   {
     "Title": "Country",
+    "HasRealBook": false,
     "Composer": "Keith Jarrett",
     "Key": "Eb",
     "Rhythm": "Even 8ths",
@@ -8139,6 +8136,7 @@
   },
   {
     "Title": "Creole Love Call",
+    "HasRealBook": false,
     "Composer": "Duke Ellington",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -8162,6 +8160,7 @@
   },
   {
     "Title": "Crepuscule With Nellie",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Ab",
     "Rhythm": "Ballad",
@@ -8238,6 +8237,7 @@
   },
   {
     "Title": "Criss Cross",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Gmin",
     "Rhythm": "Medium Swing",
@@ -8300,6 +8300,7 @@
   },
   {
     "Title": "Crystal Silence",
+    "HasRealBook": false,
     "Composer": "Chick Corea",
     "Key": "Amin",
     "Rhythm": "Ballad",
@@ -8331,8 +8332,7 @@
           "Chords": "Am7|Em7|Fmaj7#11|Bm7|Bbmaj7#11|Am9|Bm,C,D7,E7|Am7|Bbmaj7#11"
         }
       }
-    ],
-    "RealBookPage": 91
+    ]
   },
   {
     "Title": "Cute",
@@ -8373,6 +8373,7 @@
   },
   {
     "Title": "Cyclic Episode",
+    "HasRealBook": false,
     "Composer": "Sam Rivers",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -8386,6 +8387,7 @@
   },
   {
     "Title": "Cynthia's In Love",
+    "HasRealBook": false,
     "Composer": "Owens-White-Gish",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -8553,8 +8555,7 @@
           "Chords": "Fmaj7|Cm7,F7|Bb6,B07|Fmaj7/C,D7|Gm7|C7|F6|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 95
+    ]
   },
   {
     "Title": "Danny Boy",
@@ -8615,8 +8616,7 @@
           "Chords": "G6,,Bbm7,Eb7|Am7,B7#11|Em,Em/D,A7/C#,Cm7|Bm7b5,E7|Am7,F7|Bm7,Bbm7|Am7,D7|G6,,Am7,D7"
         }
       }
-    ],
-    "RealBookPage": 96
+    ]
   },
   {
     "Title": "Dat Dere",
@@ -8723,6 +8723,7 @@
   },
   {
     "Title": "Day Dreaming",
+    "HasRealBook": false,
     "Composer": "Jerome Kern",
     "Key": "Bb",
     "Rhythm": "Ballad",
@@ -8782,6 +8783,7 @@
   },
   {
     "Title": "Day Waves",
+    "HasRealBook": false,
     "Composer": "Chick Corea",
     "Key": "Dmin",
     "Rhythm": "Latin",
@@ -8799,11 +8801,11 @@
           "Chords": "F#m7b5|Fm/maj7|C/E|B7/D#|G/D|A/C#|F/C|Ab7sus|Ab7,Bbm|Bbm|E0,Ebmaj7|E0,Ebmaj7"
         }
       }
-    ],
-    "RealBookPage": 97
+    ]
   },
   {
     "Title": "Daybreak",
+    "HasRealBook": false,
     "Composer": "Adamson-Grofe",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -8837,6 +8839,7 @@
   },
   {
     "Title": "Days And Nights Waiting",
+    "HasRealBook": false,
     "Composer": "Keith Jarrett",
     "Key": "D",
     "Rhythm": "Even 8ths",
@@ -8861,8 +8864,7 @@
           "Chords": "Cm7|F7|Bbmaj7|A7|F#m7|Bm7|Em7,A7|Dmaj7"
         }
       }
-    ],
-    "RealBookPage": 98
+    ]
   },
   {
     "Title": "Days Of Wine And Roses",
@@ -8899,6 +8901,7 @@
   },
   {
     "Title": "Dear Lord",
+    "HasRealBook": false,
     "Composer": "John Coltrane",
     "Key": "D",
     "Rhythm": "Medium Swing",
@@ -8944,8 +8947,7 @@
           "Chords": "Dm|Em7b5,A7b9|Gm7,C7|Fmaj7|Em7b5,A7b9|Dm|C7sus|C7sus|C7sus|C7sus|C7sus|C7sus|C7sus,A7b9|Dm|Dm"
         }
       }
-    ],
-    "RealBookPage": 99
+    ]
   },
   {
     "Title": "Dearly Beloved",
@@ -8977,11 +8979,11 @@
           "Chords": "C6|Am7|D7|D7|Dm7|G7|C6|Em7,A7"
         }
       }
-    ],
-    "RealBookPage": 100
+    ]
   },
   {
     "Title": "Decision",
+    "HasRealBook": false,
     "Composer": "Sonny Rollins",
     "Key": "Fmin",
     "Rhythm": "Medium Swing",
@@ -8997,6 +8999,7 @@
   },
   {
     "Title": "Dedicated To You",
+    "HasRealBook": false,
     "Composer": "Cahn-Chaplin-Zaret",
     "Key": "Bb",
     "Rhythm": "Ballad",
@@ -9027,8 +9030,7 @@
           "Chords": "Bbmaj7|Eb7(Em7),(A7)|Bbmaj7|Dm7,G7|Cm7b5(Ebm7),F7b9(Ab7)|Bbmaj7,,Am7,D7|Gm7,C7,Cm7,F7|Bb6,,Cm7,F7"
         }
       }
-    ],
-    "RealBookPage": 101
+    ]
   },
   {
     "Title": "Deed I Do",
@@ -9138,11 +9140,11 @@
           "Chords": "Fmaj7|Fmaj7|G7#11|G7#11|Gm7|C7|Am7b5|D7b9|Gm7|Bbm6|Fmaj7|Dm7|G7|G7|Eb7|Eb7|G7|Gm7,C7|F6|C7"
         }
       }
-    ],
-    "RealBookPage": 105
+    ]
   },
   {
     "Title": "Desafinado (Original)",
+    "RealBookSlug": "desafinado",
     "Composer": "Antonio-Carlos Jobim",
     "Key": "E",
     "Rhythm": "Bossa Nova",
@@ -9206,8 +9208,7 @@
           "Chords": "Cmaj7,F#7b9|B7alt|F,Em7,Am7,|D7,,Dm7,G7|Gm7,C7|Fmaj7,Bb7|Cmaj7,E7#9|Am7,Eb7|D7,G7|Cmaj7,G7#5"
         }
       }
-    ],
-    "RealBookPage": 102
+    ]
   },
   {
     "Title": "Devil May Care",
@@ -9304,8 +9305,7 @@
           "Chords": "Bbmaj7,G7|Cm7,F7|Dm7,G7|Cm7,F7|Fm7,Bb7|Ebmaj7,Ab7|Cm7,F7|Bb6"
         }
       }
-    ],
-    "RealBookPage": 109
+    ]
   },
   {
     "Title": "Diane",
@@ -9342,6 +9342,7 @@
   },
   {
     "Title": "Dienda",
+    "HasRealBook": false,
     "Composer": "Kenny Kirkland",
     "Rhythm": "Waltz",
     "TimeSignature": "3/4",
@@ -9479,6 +9480,7 @@
   },
   {
     "Title": "Diverse",
+    "HasRealBook": false,
     "Composer": "Charlie Parker",
     "Key": "Bbmin",
     "Rhythm": "Up Tempo Swing",
@@ -9559,8 +9561,7 @@
           "Chords": "Bbm7,Gm7b5|C7b9,F7b9|Bb7,Ebm7|Ab7,Db7|Gb7|Gb7|Db7|Db7|Gb7|Gb7|Db7|C7b9"
         }
       }
-    ],
-    "RealBookPage": 111
+    ]
   },
   {
     "Title": "Do It Again",
@@ -9593,6 +9594,7 @@
   },
   {
     "Title": "Do Nothin' Til You Hear From Me",
+    "HasRealBook": false,
     "Composer": "Duke Ellington",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -9627,6 +9629,7 @@
   },
   {
     "Title": "Do You Know What It Means?",
+    "HasRealBook": false,
     "Composer": "Louis Alter",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -9661,6 +9664,7 @@
   },
   {
     "Title": "Dolores",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Key": "Db",
     "Rhythm": "Up Tempo Swing",
@@ -9686,8 +9690,7 @@
           "Chords": "Dm7|Fm7,Bb7|Ebmaj7|Am7,D7|Gm7|Am7b5,D7#9|Dbmaj7|Dbmaj7"
         }
       }
-    ],
-    "RealBookPage": 115
+    ]
   },
   {
     "Title": "Dolphin Dance",
@@ -9726,11 +9729,11 @@
           "Chords": "Dmaj7/E|Cmaj7/E|Dmaj7/E|Cmaj7/E|Dbmaj7/Eb|Bb13b9/Eb|Abmaj7#5/Eb|G7#5"
         }
       }
-    ],
-    "RealBookPage": 116
+    ]
   },
   {
     "Title": "Dolphin, The",
+    "HasRealBook": false,
     "Composer": "Luiz Eca",
     "Key": "E",
     "Rhythm": "Bossa Nova",
@@ -9776,6 +9779,7 @@
   },
   {
     "Title": "Domingo",
+    "HasRealBook": false,
     "Composer": "Benny Golson",
     "Key": "Cmin",
     "Rhythm": "Up Tempo Swing",
@@ -9805,6 +9809,7 @@
   },
   {
     "Title": "Don't Be That Way",
+    "RealBookSlug": "don-t-be-that-way",
     "Composer": "Edgar Sampson",
     "Key": "Db",
     "Rhythm": "Medium Swing",
@@ -9870,8 +9875,7 @@
           "Chords": "Cmaj7,Em7b5|A7b13|Dm7b5,G13b9|Cmaj7,Am7|Dm7b5,G13b9|Em7b5,A7b13|Dm7,G7|C6,G7"
         }
       }
-    ],
-    "RealBookPage": 118
+    ]
   },
   {
     "Title": "Don't Explain",
@@ -9966,8 +9970,7 @@
           "Chords": "C6|C6|A7|A7|D7|G7|C6|G7"
         }
       }
-    ],
-    "RealBookPage": 119
+    ]
   },
   {
     "Title": "Don't Go To Strangers",
@@ -10058,6 +10061,7 @@
   },
   {
     "Title": "Don't Misunderstand",
+    "HasRealBook": false,
     "Composer": "Gordon Parks",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -10163,8 +10167,7 @@
           "Chords": "Abmaj7|F7|Bb7|Bb7|Gm7b5|C7b9|Fm|C7b9|Fm|C7b9|Fm|B07|Cm7,F7|Bbm7,Eb7|Abmaj7|Bbm7,Eb7"
         }
       }
-    ],
-    "RealBookPage": 120
+    ]
   },
   {
     "Title": "Down By The Riverside",
@@ -10189,6 +10192,7 @@
   },
   {
     "Title": "Down For Double",
+    "HasRealBook": false,
     "Composer": "Freddie Green",
     "Key": "Bb",
     "Rhythm": "Medium Up Swing",
@@ -10332,8 +10336,7 @@
           "Chords": "G6|Eb7,D7|G6|E7b9|Am7|Cm6,F9|Gmaj7,,Eb7,D7|G6,D7"
         }
       }
-    ],
-    "RealBookPage": 121
+    ]
   },
   {
     "Title": "Dream Dancing",
@@ -10394,8 +10397,7 @@
           "Chords": "Cmaj7|Gm7/C|Cmaj7|Gm7,F#7|Cm7/F,F7|Dm7,Ebm7|Dm7,Db7#11|Cmaj7"
         }
       }
-    ],
-    "RealBookPage": 122
+    ]
   },
   {
     "Title": "Driftin'",
@@ -10445,6 +10447,7 @@
   },
   {
     "Title": "Duke Ellington's Sound Of Love",
+    "HasRealBook": false,
     "Composer": "Charles Mingus",
     "Key": "Db",
     "Rhythm": "Ballad",
@@ -10518,8 +10521,7 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 132
+    ]
   },
   {
     "Title": "Early Autumn",
@@ -10589,6 +10591,7 @@
   },
   {
     "Title": "East St. Louis Toodle-oo",
+    "HasRealBook": false,
     "Composer": "Ellington-Milley",
     "Key": "Cmin",
     "Rhythm": "Medium Swing",
@@ -10653,8 +10656,7 @@
           "Chords": "Bbmaj7,F7|Bb7|Ebmaj7|Cm7,C#07|Bbmaj7,F7|Bbmaj7,Gm7|C7,F7|Bb6,,Cm7,F7"
         }
       }
-    ],
-    "RealBookPage": 123
+    ]
   },
   {
     "Title": "Easy Does It",
@@ -10715,8 +10717,7 @@
           "Chords": "Fmaj7,F#07|Gm7,G#07|Fmaj7/A,,Cm7,F7|Bbmaj7,Eb7|Fmaj7,Dm7|Gm7,C7|Fmaj7,Dm7|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 124
+    ]
   },
   {
     "Title": "Easy Street",
@@ -10784,8 +10785,7 @@
           "Chords": "Am7|Cm6,F7|Gmaj7,C7|Bm7,Bb07|Am7|D7|G6|Bm7,E7b9"
         }
       }
-    ],
-    "RealBookPage": 125
+    ]
   },
   {
     "Title": "Ecaroh",
@@ -10859,6 +10859,7 @@
   },
   {
     "Title": "Eiderdown",
+    "HasRealBook": false,
     "Composer": "Steve Swallow",
     "Key": "Gmin",
     "Rhythm": "Medium Swing",
@@ -10903,11 +10904,11 @@
           "Chords": "F7sus|Bb7sus|F7sus|F7sus|Bb7sus|Bb7sus|F7sus|F7sus|C7sus|Bb7sus|F7sus(Dbmaj7#11)|F7sus(Dbmaj7#11)"
         }
       }
-    ],
-    "RealBookPage": 127
+    ]
   },
   {
     "Title": "El Cajon",
+    "HasRealBook": false,
     "Composer": "Johnny Mandel",
     "Key": "Bb",
     "Rhythm": "Bossa Nova",
@@ -10951,11 +10952,11 @@
           "Chords": "Fmaj7|Ebmaj7|Dm7,Bb7|B7,E7#5#9|Fm7|Gbmaj7|Fm7|Gbmaj7,Ebmaj7|Ebmaj7|Ebmaj7|Cm7|Dm7,G7|Cm7|Dm7,Em7|Em7|Em7|Em7|Em7"
         }
       }
-    ],
-    "RealBookPage": 128
+    ]
   },
   {
     "Title": "Elora",
+    "HasRealBook": false,
     "Composer": "J.J. Johnson",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -11134,8 +11135,7 @@
           "Chords": "Eb7,E7|Eb7,E7|Eb7,E7|Eb7,E7|Db7,D7|Db7,D7|Db7,D7|Db7,D7"
         }
       }
-    ],
-    "RealBookPage": 129
+    ]
   },
   {
     "Title": "Equinox",
@@ -11149,11 +11149,11 @@
           "Chords": "C#m7|C#m7|C#m7|C#m7|F#m7|F#m7|C#m7|C#m7|A7#11|G#7|C#m7|C#m7"
         }
       }
-    ],
-    "RealBookPage": 130
+    ]
   },
   {
     "Title": "Eronel",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -11246,6 +11246,7 @@
   },
   {
     "Title": "Every Time We Say Goodbye",
+    "RealBookSlug": "evry-time-we-say-goodbye",
     "Composer": "Cole Porter",
     "Key": "Eb",
     "Rhythm": "Ballad",
@@ -11414,6 +11415,7 @@
   },
   {
     "Title": "Everything I've Got Belongs To You",
+    "HasRealBook": false,
     "Composer": "Rodgers-Hart",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -11511,6 +11513,7 @@
   },
   {
     "Title": "Eye of the Hurricane",
+    "RealBookSlug": "the-eye-of-the-hurricane",
     "Composer": "Herbie Hancock",
     "Key": "Fmin",
     "Rhythm": "Up Tempo Swing",
@@ -11532,6 +11535,7 @@
   },
   {
     "Title": "Fall",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Key": "Emin",
     "Rhythm": "Ballad",
@@ -11543,11 +11547,11 @@
           "Chords": "F#7sus|B13b9|E7sus|Ebmaj7#11|F#7sus|B13b9|E7sus|Ebmaj7#11|Dmaj7|D13b9|Gm7|Bm7,Abmaj7#11|F#7sus|B13b9|Em7,Cmaj7/B|Em7,Cmaj7/B"
         }
       }
-    ],
-    "RealBookPage": 133
+    ]
   },
   {
     "Title": "Falling Grace",
+    "HasRealBook": false,
     "Composer": "Steve Swallow",
     "Key": "Ab",
     "Rhythm": "Even 8ths",
@@ -11569,11 +11573,11 @@
           "Chords": "Abmaj7|Dbmaj7"
         }
       }
-    ],
-    "RealBookPage": 134
+    ]
   },
   {
     "Title": "Falling In Love Again",
+    "HasRealBook": false,
     "Composer": "Frederick Hollander",
     "Rhythm": "Waltz",
     "TimeSignature": "3/4",
@@ -11626,11 +11630,11 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 135
+    ]
   },
   {
     "Title": "Farmer's Trust",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Rhythm": "Waltz",
     "TimeSignature": "3/4",
@@ -11769,11 +11773,11 @@
           "Chords": "Eb7,D7#9|Gm7,Abmaj7|Bmaj7,D7|Dm7,G7|Eb7,D7#9|Dbmaj7,C7|Bmaj7|Bmaj7"
         }
       }
-    ],
-    "RealBookPage": 136
+    ]
   },
   {
     "Title": "Feel Like Makin' Love",
+    "HasRealBook": false,
     "Composer": "Eugene McDaniels",
     "Key": "Eb",
     "Rhythm": "Rock Pop",
@@ -11795,6 +11799,7 @@
   },
   {
     "Title": "Feels So Good",
+    "HasRealBook": false,
     "Composer": "Chuck Mangione",
     "Key": "F",
     "Rhythm": "Funk",
@@ -11864,6 +11869,7 @@
   },
   {
     "Title": "Firm Roots",
+    "HasRealBook": false,
     "Composer": "Cedar Walton",
     "Key": "Eb",
     "Rhythm": "Up Tempo Swing",
@@ -11925,6 +11931,7 @@
   },
   {
     "Title": "Flamenco Sketches",
+    "HasRealBook": false,
     "Composer": "Davis-Evans",
     "Rhythm": "Ballad",
     "TimeSignature": "4/4",
@@ -12182,8 +12189,7 @@
           "Chords": "Cm11|Cm11|Cm11|Cm11|Cm11|Cm11|Cm11|Cm11|Fm11|Fm11|Fm11|Fm11|Cm11|Cm11|Cm11|Cm11|F#m7b5|F7#11|E7alt|A7alt|Cm11|Cm11|Cm11|Cm11"
         }
       }
-    ],
-    "RealBookPage": 141
+    ]
   },
   {
     "Title": "For All We Know",
@@ -12203,8 +12209,7 @@
           "Chords": "Eb6|F7|Fm7|Fm7,Bb7|Ebmaj7,Abmaj7|Gm7b5,C7b13|Fm7|Abm7,Db7|Ebmaj7|Am7,D7|G7,Db7#11|C7sus,C7|Fm7,B7#11|Bb7sus,Bb7|Eb6,Cm7|Fm7,Bb7"
         }
       }
-    ],
-    "RealBookPage": 142
+    ]
   },
   {
     "Title": "For Heaven's Sake",
@@ -12232,11 +12237,11 @@
           "Chords": "Bbm7,Eb7|Am7,Dm7|Gm7b5,C7b9|Fmaj7,F7|Bbm7,Eb7|Am7,D7|Gm7,C7sus|F6"
         }
       }
-    ],
-    "RealBookPage": 143
+    ]
   },
   {
     "Title": "For Jan",
+    "HasRealBook": false,
     "Composer": "Kenny Wheeler",
     "Key": "A",
     "Rhythm": "Waltz",
@@ -12342,8 +12347,7 @@
           "Chords": "Fmaj7,Dm7|Gm7,C7|Fmaj7,Dm7|Gm7,C7|F6,Dm7|Gm7,C7|F6,D7|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 144
+    ]
   },
   {
     "Title": "For You, For Me, For Evermore",
@@ -12385,11 +12389,11 @@
           "Chords": "Cm7|Bb7|Ebmaj7|Ebmaj7|Bb7|Ab7#11|Gbmaj7|Gbmaj7|Gbm7|Am7|Cm7|Ebm7|C6|C6"
         }
       }
-    ],
-    "RealBookPage": 145
+    ]
   },
   {
     "Title": "Forever Sonny",
+    "HasRealBook": false,
     "Composer": "Jimmy Heath",
     "Key": "Bb",
     "Rhythm": "Bossa Nova",
@@ -12454,8 +12458,7 @@
           "Chords": "Ebmaj7/G|F#m7,B7|Fm7|Bb7|Gm7,Gbm7|Fm7,Bb7|Ebmaj7|Ebmaj7"
         }
       }
-    ],
-    "RealBookPage": 146
+    ]
   },
   {
     "Title": "Four Brothers",
@@ -12494,6 +12497,7 @@
   },
   {
     "Title": "Four In One",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -12532,11 +12536,11 @@
           "Chords": "Gm7|Gm7|Gm7|Gm7|Cm7,F7|Bbm7,Eb7|Am7,D7|Ebm7,Ab7|Gm7|Gm7|Gm7|Cm7,F7|Bbmaj7,Gm7|Eb7,D7|Gm7|Am7b5,D7b9"
         }
       }
-    ],
-    "RealBookPage": 147
+    ]
   },
   {
     "Title": "Fran Dance",
+    "HasRealBook": false,
     "Composer": "Miles Davis",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -12571,6 +12575,7 @@
   },
   {
     "Title": "Freckle Face",
+    "HasRealBook": false,
     "Composer": "Sammy Nestico",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -12624,11 +12629,11 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 148
+    ]
   },
   {
     "Title": "Freight Train",
+    "RealBookSlug": "freight-trane",
     "Composer": "Tommy Flanagan",
     "Key": "Ab",
     "Rhythm": "Medium Up Swing",
@@ -12671,6 +12676,7 @@
   },
   {
     "Title": "Friday The 13th",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -12685,6 +12691,7 @@
   },
   {
     "Title": "Frim Fram Sauce, The",
+    "RealBookSlug": "frim-fram-sauce",
     "Composer": "Joe Richardel",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -12778,11 +12785,11 @@
           "Chords": "Fm9|Bb13|Fm9|Bb13|Fm9|Bb13|Fm9(Db9)|C7#9|Fm9|Bb13|Fm9|Bb13|Fm9|Bb13|Fm9(Db9)|Fm9(C7#9)"
         }
       }
-    ],
-    "RealBookPage": 151
+    ]
   },
   {
     "Title": "Funk In Deep Freeze",
+    "HasRealBook": false,
     "Composer": "Hank Mobley",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -12831,6 +12838,7 @@
   },
   {
     "Title": "Gallop's Gallop",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -12859,6 +12867,7 @@
   },
   {
     "Title": "Gary's Notebook",
+    "HasRealBook": false,
     "Composer": "Lee Morgan",
     "Key": "Cmin",
     "Rhythm": "Waltz",
@@ -12909,11 +12918,11 @@
           "Chords": "C7,Ab7|G7,C7|F7,Bb7|Eb6,,Ab7,G7"
         }
       }
-    ],
-    "RealBookPage": 150
+    ]
   },
   {
     "Title": "Gentle Rain, The",
+    "RealBookSlug": "gentle-rain",
     "Composer": "Luiz Bonfa",
     "Key": "Amin",
     "Rhythm": "Bossa Nova",
@@ -12937,6 +12946,7 @@
   },
   {
     "Title": "Gentle Wind And Falling Tear",
+    "HasRealBook": false,
     "Composer": "Gary Burton",
     "Key": "Ab",
     "Rhythm": "Ballad",
@@ -13086,8 +13096,7 @@
           "Chords": "Bmaj7,D7|Gmaj7,Bb7|Ebmaj7|Am7,D7|Gmaj7,Bb7|Ebmaj7,F#7|Bmaj7|Fm7,Bb7|Ebmaj7|Am7,D7|Gmaj7|C#m7,F#7|Bmaj7|Fm7,Bb7|Ebmaj7|C#m7,F#7"
         }
       }
-    ],
-    "RealBookPage": 154
+    ]
   },
   {
     "Title": "Girl From Ipanema, The",
@@ -13201,6 +13210,7 @@
   },
   {
     "Title": "Gloria's Step",
+    "HasRealBook": false,
     "Composer": "Scott LaFaro",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -13217,8 +13227,7 @@
           "Chords": "Em7|Fmaj7|Am7|Em7b5|Gm7b5|Dm7b5|Fm7b5|Bbm7b5|Eb7#5#9|Eb7#5#9"
         }
       }
-    ],
-    "RealBookPage": 156
+    ]
   },
   {
     "Title": "Glory Of Love, The",
@@ -13288,11 +13297,11 @@
           "Chords": "Eb,Eb7,Ab6,|Eb,Eb7,Ab6,|Bbm7,Eb7|Bbm7,Eb7|Abmaj7|Abm6|Gm7,C7b9|Fm7,Bb7|Eb6|Fm7,Bb7"
         }
       }
-    ],
-    "RealBookPage": 157
+    ]
   },
   {
     "Title": "Godchild",
+    "HasRealBook": false,
     "Composer": "George Wallington",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -13328,6 +13337,7 @@
   },
   {
     "Title": "Golden Earring",
+    "RealBookSlug": "golden-earrings",
     "Composer": "Jay Livingston",
     "Key": "Cmin",
     "Rhythm": "Medium Swing",
@@ -13517,6 +13527,7 @@
   },
   {
     "Title": "Got A Match?",
+    "HasRealBook": false,
     "Composer": "Chick Corea",
     "Key": "Dmin",
     "Rhythm": "Up Tempo Swing",
@@ -13531,6 +13542,7 @@
   },
   {
     "Title": "Grand Central",
+    "HasRealBook": false,
     "Composer": "John Coltrane",
     "Key": "Bbmin",
     "Rhythm": "Up Tempo Swing",
@@ -13562,11 +13574,11 @@
           "Chords": "Fm7|Bbm7,Eb7|Abm7,Db7|F#m7,B7|Bbm7|B7#11|Bbm7|B7#11|Bbm7|B7#11|Bbm7|Bbm7"
         }
       }
-    ],
-    "RealBookPage": 161
+    ]
   },
   {
     "Title": "Gravy Waltz, The",
+    "RealBookSlug": "gravy-waltz",
     "Composer": "Ray Brown",
     "Rhythm": "Waltz",
     "TimeSignature": "3/4",
@@ -13594,6 +13606,7 @@
   },
   {
     "Title": "Green Chimneys",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "G#min",
     "Rhythm": "Medium Swing",
@@ -13668,11 +13681,11 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 163
+    ]
   },
   {
     "Title": "H & H",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Rhythm": "Up Tempo Swing",
     "TimeSignature": "3/4",
@@ -13749,11 +13762,11 @@
           "Chords": "Cmaj7|Cmaj7|Fm7|Bb7|Cmaj7|Cmaj7|Bm7,E7|Bbm7,Eb7|Abmaj7|Abmaj7|Am7|D7|Dm7|G7|Cmaj7,Ebmaj7|Abmaj7,Dbmaj7"
         }
       }
-    ],
-    "RealBookPage": 167
+    ]
   },
   {
     "Title": "Hallelujah I Love Her So",
+    "HasRealBook": false,
     "Composer": "Ray Charles",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -13782,6 +13795,7 @@
   },
   {
     "Title": "Hallucinations",
+    "HasRealBook": false,
     "Composer": "Bud Powell",
     "Key": "F",
     "Rhythm": "Up Tempo Swing",
@@ -13861,6 +13875,7 @@
   },
   {
     "Title": "Happy Little Sunbeam",
+    "HasRealBook": false,
     "Composer": "Russ Freeman",
     "Key": "F",
     "Rhythm": "Up Tempo Swing",
@@ -14028,11 +14043,11 @@
           "Chords": "Fmaj7,Bb7|Am7,D7|Gm7|C7|Am7,D7|Gm7,C7|F6|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 169
+    ]
   },
   {
     "Title": "He's A Tramp",
+    "HasRealBook": false,
     "Composer": "Lee-Burke",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -14124,6 +14139,7 @@
   },
   {
     "Title": "Heaven",
+    "HasRealBook": false,
     "Composer": "Duke Ellington",
     "Key": "Bb",
     "Rhythm": "Ballad",
@@ -14148,11 +14164,11 @@
           "Chords": "Bbmaj7|Bbmaj7|G7|G7|C7|C7,F7|Bbmaj7|Bbmaj7"
         }
       }
-    ],
-    "RealBookPage": 170
+    ]
   },
   {
     "Title": "Hello",
+    "RealBookSlug": "hello-benny-carter",
     "Composer": "Milt Jackson",
     "Key": "G",
     "Rhythm": "Ballad",
@@ -14243,11 +14259,11 @@
           "Chords": "Cmaj7|Dm7|Em7|Dm7|Cmaj7|C#07|Dm7|G7|Dm7b5|G7/B|Ebmaj7/Bb|G7|Dm7|G7|Gm7|C7|F6|Fm7|E7|A7|Dm7|Ab7,G7|C6|C6"
         }
       }
-    ],
-    "RealBookPage": 173
+    ]
   },
   {
     "Title": "Here's That Rainy Day",
+    "RealBookSlug": "here-s-that-rainy-day",
     "Composer": "Jimmy Van-Heusen",
     "Key": "G",
     "Rhythm": "Ballad",
@@ -14277,11 +14293,11 @@
           "Chords": "Cmaj7|Am7,D7|Bm7,Em7|A7|Am7|D7|G6,Em7|Am7,D7"
         }
       }
-    ],
-    "RealBookPage": 172
+    ]
   },
   {
     "Title": "Here's That Sunny Day",
+    "HasRealBook": false,
     "Composer": "Barney Kessel",
     "Key": "A",
     "Rhythm": "Bossa Nova",
@@ -14329,6 +14345,7 @@
   },
   {
     "Title": "Here's To Life",
+    "HasRealBook": false,
     "Composer": "Artie Butler",
     "Key": "Cmin",
     "Rhythm": "Ballad",
@@ -14369,6 +14386,7 @@
   },
   {
     "Title": "Here's To My Lady",
+    "HasRealBook": false,
     "Composer": "Bloom-Mercer",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -14435,6 +14453,7 @@
   },
   {
     "Title": "Heyoke",
+    "HasRealBook": false,
     "Composer": "Kenny Wheeler",
     "Key": "F",
     "Rhythm": "Waltz",
@@ -14457,6 +14476,7 @@
   },
   {
     "Title": "Hideaway",
+    "HasRealBook": false,
     "Composer": "David Sanborn",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -14516,6 +14536,7 @@
   },
   {
     "Title": "High Hopes",
+    "HasRealBook": false,
     "Composer": "Jimmy Van-Heusen",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -14542,6 +14563,7 @@
   },
   {
     "Title": "Hocus-Pocus",
+    "HasRealBook": false,
     "Composer": "Lee Morgan",
     "Key": "F",
     "Rhythm": "Medium Up Swing",
@@ -14606,6 +14628,7 @@
   },
   {
     "Title": "Home Cookin'",
+    "HasRealBook": false,
     "Composer": "Horace Silver",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -14641,6 +14664,7 @@
   },
   {
     "Title": "Homecoming",
+    "HasRealBook": false,
     "Composer": "Dave Holland",
     "Key": "Eb",
     "Rhythm": "Medium Up Swing",
@@ -14698,6 +14722,7 @@
   },
   {
     "Title": "Horace-Scope",
+    "HasRealBook": false,
     "Composer": "Horace Silver",
     "Key": "Db",
     "Rhythm": "Medium Up Swing",
@@ -14758,6 +14783,7 @@
   },
   {
     "Title": "House Of Jade",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Key": "Cmin",
     "Rhythm": "Slow Swing",
@@ -14781,8 +14807,7 @@
           "Chords": "Dm7b5,Dbmaj7|Cm7,Db7#11|Eb7,F7|Db7,Cm7|Dm7b5,Dbmaj7|Cm7,F7|Eb7,D9sus|Db7,Cm7"
         }
       }
-    ],
-    "RealBookPage": 176
+    ]
   },
   {
     "Title": "How About You",
@@ -14896,8 +14921,7 @@
           "Chords": "Ebmaj7|Am7b5,D7b9|Gmaj7|Am7,D7|Bm7,E7|Am7,D7|G6|Am7,D7"
         }
       }
-    ],
-    "RealBookPage": 177
+    ]
   },
   {
     "Title": "How Insensitive",
@@ -14918,8 +14942,7 @@
           "Chords": "Cm6|Cm6|B07|B07|Bbmaj7|Em7b5,A7b9|Dm|Dm,Db7|Cm7|F7|Bm7|E7b9|Bbmaj7|A7b9|Dm|Dm"
         }
       }
-    ],
-    "RealBookPage": 178
+    ]
   },
   {
     "Title": "How Little We Know",
@@ -15010,8 +15033,7 @@
           "Chords": "Am7|Ab07|Am7/G|D7/F#|Em7|Am7|Ab7|G7|C6|Gm7|F#m7b5|B7b9"
         }
       }
-    ],
-    "RealBookPage": 179
+    ]
   },
   {
     "Title": "Humpty Dumpty",
@@ -15190,8 +15212,7 @@
           "Chords": "Cmaj7,Am7|Dm7,G7|Bm7,E7,Bbm7,Eb7|Am7,D7,Abm7,Db7|Cmaj7,A7#5|Dm7,G7|C6,A7|D7,G7"
         }
       }
-    ],
-    "RealBookPage": 181
+    ]
   },
   {
     "Title": "I Can't Give You Anything But Love",
@@ -15224,8 +15245,7 @@
           "Chords": "Bbmaj7|Eb7|Fmaj7|D7|Gm7|C7|F6,D7|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 182
+    ]
   },
   {
     "Title": "I Concentrate On You",
@@ -15322,8 +15342,7 @@
           "Chords": "Am7|Ab7|Gm7b5,C7b9|Fmaj7,Bb7|Em7,A7|Dm7,G7|C6|Dm7,G7"
         }
       }
-    ],
-    "RealBookPage": 183
+    ]
   },
   {
     "Title": "I Cover The Waterfront",
@@ -15452,6 +15471,7 @@
   },
   {
     "Title": "I Don't Know Enough About You",
+    "HasRealBook": false,
     "Composer": "Peggy Lee",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -15486,6 +15506,7 @@
   },
   {
     "Title": "I Don't Want To Miss Mississippi",
+    "HasRealBook": false,
     "Composer": "Serger Ellis",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -15534,6 +15555,7 @@
   },
   {
     "Title": "I Feel Pretty",
+    "HasRealBook": false,
     "Composer": "Bernstein-Sondheim",
     "Rhythm": "Waltz",
     "TimeSignature": "3/4",
@@ -15567,6 +15589,7 @@
   },
   {
     "Title": "I Found A New Baby",
+    "RealBookSlug": "ive-found-a-new-baby",
     "Composer": "Palmer-Williams",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -15631,6 +15654,7 @@
   },
   {
     "Title": "I Get Along Without You",
+    "RealBookSlug": "i-get-along-without-you-very-well",
     "Composer": "Hoagy Carmichael",
     "Key": "Bb",
     "Rhythm": "Ballad",
@@ -15665,6 +15689,7 @@
   },
   {
     "Title": "I Got It Bad",
+    "HasRealBook": false,
     "Composer": "Duke Ellington",
     "Key": "G",
     "Rhythm": "Ballad",
@@ -15740,6 +15765,7 @@
   },
   {
     "Title": "I Got The Sun In The Morning",
+    "HasRealBook": false,
     "Composer": "Irving Berlin",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -15983,6 +16009,7 @@
   },
   {
     "Title": "I Left My Heart In San Francisco",
+    "RealBookSlug": "i-left-my-heart-in-san-francisko",
     "Composer": "George Cory",
     "Rhythm": "Ballad",
     "TimeSignature": "4/4",
@@ -16040,11 +16067,11 @@
           "Chords": "Eb6,Ab7|Ebmaj7,Cm7|Gm7,C7|Gm7,C7|Fm/Ab,Gm7,Fm7,F#0|Ebmaj7/G,Ab7|Ebmaj7/Bb,Bb7|Eb6,Bb7"
         }
       }
-    ],
-    "RealBookPage": 185
+    ]
   },
   {
     "Title": "I Like The Likes Of You",
+    "HasRealBook": false,
     "Composer": "Vernon Duke",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -16080,6 +16107,7 @@
   },
   {
     "Title": "I Love Being Here With You",
+    "HasRealBook": false,
     "Composer": "Bill Schluger, Peggy Lee",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -16132,8 +16160,7 @@
           "Chords": "C6|C6|C6|C6|C6|Em7,Eb07|Dm7|G7|F6|F6|Em7|A7|Dm7|G7|C6|Dm7b5,G7b9"
         }
       }
-    ],
-    "RealBookPage": 186
+    ]
   },
   {
     "Title": "I Love You",
@@ -16154,8 +16181,7 @@
           "Chords": "Gm7|C7|Fmaj7|Fmaj7|Am7b5|D7b9|Gm7|C7|Gm7b5|C7b9|Fmaj7|Am7b5,D7b9|G7|C7|F6|F6"
         }
       }
-    ],
-    "RealBookPage": 187
+    ]
   },
   {
     "Title": "I Loves You Porgy",
@@ -16270,8 +16296,7 @@
           "Chords": "Eb7|Eb7|Eb7|Eb7"
         }
       }
-    ],
-    "RealBookPage": 188
+    ]
   },
   {
     "Title": "I Only Have Eyes For You",
@@ -16345,8 +16370,7 @@
           "Chords": "Ebmaj7,G7|Abmaj7,A07|Bb7,B07|Cm7,Cm7/Bb|Am7b5,D7b9|Gm7b5,C7b9|Fm7,Bb7alt|Eb6,,Fm7,Bb7"
         }
       }
-    ],
-    "RealBookPage": 189
+    ]
   },
   {
     "Title": "I Remember You",
@@ -16446,8 +16470,7 @@
           "Chords": "Cmaj7|Bm7b5,E7b9|Am7|D7,(Eb07)|Dm7|G7|C6,F7|Em7,A7"
         }
       }
-    ],
-    "RealBookPage": 191
+    ]
   },
   {
     "Title": "I Surrender Dear",
@@ -16485,6 +16508,7 @@
   },
   {
     "Title": "I Think Of You",
+    "HasRealBook": false,
     "Composer": "Elliot-Marcotte",
     "Key": "Ab",
     "Rhythm": "Ballad",
@@ -16553,6 +16577,7 @@
   },
   {
     "Title": "I Used To Be Color Blind",
+    "HasRealBook": false,
     "Composer": "Irving Berlin",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -16743,6 +16768,7 @@
   },
   {
     "Title": "I Wish I Knew How It Would Feel To Be Free",
+    "HasRealBook": false,
     "Composer": "Billy Taylor",
     "Key": "F",
     "Rhythm": "Even 8ths",
@@ -16753,8 +16779,7 @@
           "Chords": "F,A7|Dm,F7|Bb,C7sus|F|F,Bb|F|C,G7|C7|F,A7|Dm,F7|Bb,C7sus|F,B07|F/C,A7/C#|Dm,B07|F/C,C7sus|F"
         }
       }
-    ],
-    "RealBookPage": 192
+    ]
   },
   {
     "Title": "I Wish I Were In Love Again",
@@ -16926,6 +16951,7 @@
   },
   {
     "Title": "I'll Get By (As Long As I Have You)",
+    "RealBookSlug": "ill-get-by",
     "Composer": "Ahlert-Turk",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -16995,11 +17021,11 @@
           "Chords": "Abmaj7|Db7|Ebmaj7|C9|Fm7|Fm7,Bb7b9|Eb6|Gm7,Gb07"
         }
       }
-    ],
-    "RealBookPage": 193
+    ]
   },
   {
     "Title": "I'll Only Miss Her When I Think Of Her",
+    "HasRealBook": false,
     "Composer": "Cahn-VanHeusen",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -17050,8 +17076,7 @@
           "Chords": "Cm7|F7|Bbmaj7|Gm7|Cm7|F7|Bbmaj7|Bbmaj7|Am7|D7|Gmaj7|Gmaj7|F#m7|B7|Emaj7|Am7,D7"
         }
       }
-    ],
-    "RealBookPage": 194
+    ]
   },
   {
     "Title": "I'll See You In My Dreams",
@@ -17152,6 +17177,7 @@
   },
   {
     "Title": "I'm All Smiles",
+    "HasRealBook": false,
     "Composer": "Leonard-Martin",
     "Key": "D",
     "Rhythm": "Waltz",
@@ -17176,8 +17202,7 @@
           "Chords": "D7#9|Gm7|C#7#9|B6/C,C6|Am7|D7|Bm7|E7|C#m7|F#7|Bmaj7|G#m7|Em7|A7|Dmaj7|D7|F#/G,G7|E7/G#|A7|A7/G|F#m7|Bm7|Em7|A7,A7/G|F#7|Bm7|Em7|A7|Dmaj7|Dmaj7"
         }
       }
-    ],
-    "RealBookPage": 195
+    ]
   },
   {
     "Title": "I'm Always Chasing Rainbows",
@@ -17239,11 +17264,11 @@
           "Chords": "D7,G7|C6,A7|D7,G7|Ebm7,Ab7|D7,G7|C7,Bb7,A7,|D7,G7|C6"
         }
       }
-    ],
-    "RealBookPage": 197
+    ]
   },
   {
     "Title": "I'm Confessin' (That I Love You)",
+    "RealBookSlug": "im-confessin",
     "Composer": "Daugherty-Neiberg-Reynolds",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -17347,6 +17372,7 @@
   },
   {
     "Title": "I'm Gonna Laugh You Right Out Of My Life",
+    "HasRealBook": false,
     "Composer": "Cy Coleman",
     "Key": "F",
     "Rhythm": "Ballad",
@@ -17580,6 +17606,7 @@
   },
   {
     "Title": "I'm Through With Love",
+    "RealBookSlug": "im-thru-with-love",
     "Composer": "Kahn-Malneck-Livingston",
     "Key": "F",
     "Rhythm": "Ballad",
@@ -17862,6 +17889,7 @@
   },
   {
     "Title": "I've Told Eve'ry Little Star",
+    "RealBookSlug": "ive-told-evry-little-star",
     "Composer": "Jerome Kern",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -17953,6 +17981,7 @@
   },
   {
     "Title": "If I Could Be With You",
+    "HasRealBook": false,
     "Composer": "James Johnson",
     "Key": "Eb",
     "Rhythm": "Ballad",
@@ -18048,6 +18077,7 @@
   },
   {
     "Title": "If I Knew Then (What I Know Now)",
+    "HasRealBook": false,
     "Composer": "Jurgens-Howard",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -18103,6 +18133,7 @@
   },
   {
     "Title": "If I Ruled The World",
+    "HasRealBook": false,
     "Composer": "Leslie Bricusse",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -18196,6 +18227,7 @@
   },
   {
     "Title": "If There Is Someone Lovelier",
+    "HasRealBook": false,
     "Composer": "Dietz-Schwartz",
     "Rhythm": "Ballad",
     "TimeSignature": "4/4",
@@ -18257,6 +18289,7 @@
   },
   {
     "Title": "If You Ever Should Leave",
+    "HasRealBook": false,
     "Composer": "Cahn-Chaplin",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -18381,8 +18414,7 @@
           "Chords": "Dm11|Dm11|Dm11|Dm11|Dm11|Dm11|Dm11|Dm11"
         }
       }
-    ],
-    "RealBookPage": 202
+    ]
   },
   {
     "Title": "In A Little Spanish Town",
@@ -18407,6 +18439,7 @@
   },
   {
     "Title": "In A Mellow Tone (In A Mellotone)",
+    "RealBookSlug": "in-a-mellow-tone",
     "Composer": "Duke Ellington",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -18436,8 +18469,7 @@
           "Chords": "Db7|D07|Ab6/Eb|F7|Bb7|Eb7|Ab6|F7"
         }
       }
-    ],
-    "RealBookPage": 203
+    ]
   },
   {
     "Title": "In a Sentimental Mood",
@@ -18472,8 +18504,7 @@
           "Chords": "Dm,Dm/maj7|Dm7,Dm6|Gm,Gm/maj7|Gm7,,Em7b5,A7|Dm|D7|Gm7,C7b9|F6,,Em7b5,A7"
         }
       }
-    ],
-    "RealBookPage": 204
+    ]
   },
   {
     "Title": "In A Shanty In Old Shanty Town",
@@ -18524,6 +18555,7 @@
   },
   {
     "Title": "In Her Family",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "E",
     "Rhythm": "Even 8ths",
@@ -18584,6 +18616,7 @@
   },
   {
     "Title": "In Pursuit Of The 27th Man",
+    "HasRealBook": false,
     "Composer": "Horace Silver",
     "Rhythm": "Latin",
     "Sections": [
@@ -18617,6 +18650,7 @@
   },
   {
     "Title": "In The Cool, Cool, Cool Of The Evening",
+    "HasRealBook": false,
     "Composer": "Hoagy Carmichael",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -18638,6 +18672,7 @@
   },
   {
     "Title": "In The Middle Of A Kiss",
+    "HasRealBook": false,
     "Composer": "Sam Coslow",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -18719,8 +18754,7 @@
           "Chords": "Cmaj7,C7|C6,Caug|Cmaj7,Em7b5|A7|Dm7,D#07|Em7,A7|Dm7|Ab7#11,G7|C6|Dm7,G7"
         }
       }
-    ],
-    "RealBookPage": 207
+    ]
   },
   {
     "Title": "In Walked Bud",
@@ -18815,6 +18849,7 @@
   },
   {
     "Title": "Inch Worm, The",
+    "HasRealBook": false,
     "Composer": "Frank Loesser",
     "Key": "F",
     "Rhythm": "Waltz",
@@ -18839,8 +18874,7 @@
           "Chords": "F13|Eb13|F13"
         }
       }
-    ],
-    "RealBookPage": 209
+    ]
   },
   {
     "Title": "Indian Summer",
@@ -18877,6 +18911,7 @@
   },
   {
     "Title": "Indiana (Back Home Again In)",
+    "RealBookSlug": "indiana",
     "Composer": "James Hanley",
     "Key": "F",
     "Rhythm": "Up Tempo Swing",
@@ -18935,8 +18970,7 @@
           "Chords": "F#m7b5|F#m7b5|F#m7b5|F#m7b5|Fmaj7#11|Fmaj7#11|Fmaj7#11|Fmaj7#11|Ebmaj7#11|Ebmaj7#11|Ebmaj7#11|Ebmaj7#11|Dbmaj7#11|Dbmaj7#11|Dbmaj7#11|Dbmaj7#11|Emaj7#11|Dbmaj7#11|Dmaj7#11|Bmaj7#11|Cmaj7|Amaj7|Bb7|Gmaj7"
         }
       }
-    ],
-    "RealBookPage": 211
+    ]
   },
   {
     "Title": "Interplay",
@@ -18950,11 +18984,11 @@
           "Chords": "Fm6|Fm6|Fm6|Fm6,F7b9|Bbm7|Bbm7|Fm6|Fm6|Db7|C7b9|Fm6|Gm7b5,C7b9"
         }
       }
-    ],
-    "RealBookPage": 212
+    ]
   },
   {
     "Title": "Intrepid Fox, The",
+    "HasRealBook": false,
     "Composer": "Freddie Hubbard",
     "Key": "Cmin",
     "Rhythm": "Medium Up Swing",
@@ -18979,8 +19013,7 @@
           "Chords": "Cm7|Cm7|Cm7|Cm7|Cm7|Cm7|Bmaj7#11|Bmaj7#11|Bmaj7#11|Bmaj7#11|Bmaj7#11|Bmaj7#11|Bb7sus|Bb7sus|Bb7sus|Bb7sus|Bb7sus|Bb7sus|F7sus|F7sus|F7sus|F7sus|F7sus|F7sus"
         }
       }
-    ],
-    "RealBookPage": 213
+    ]
   },
   {
     "Title": "Invitation",
@@ -19006,11 +19039,11 @@
           "Chords": "B7#11|B7#11|Fm7b5|Bb7#9|Ebm/maj7|Ebm/maj7"
         }
       }
-    ],
-    "RealBookPage": 214
+    ]
   },
   {
     "Title": "Iris",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Key": "Fmin",
     "Rhythm": "Waltz",
@@ -19021,11 +19054,11 @@
           "Chords": "Fm11|Fm11|Emaj7#11|Gbmaj7#11|Bb7#5|Db7#11|Abmaj7#5|Abmaj7#5|Cm7|Cm7|Db7#11|Cm7|Db7#11|Dbmb6|Db7#11|Db7#11"
         }
       }
-    ],
-    "RealBookPage": 215
+    ]
   },
   {
     "Title": "Irresistable You",
+    "HasRealBook": false,
     "Composer": "Gene DePaul",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -19055,6 +19088,7 @@
   },
   {
     "Title": "Is That So?",
+    "HasRealBook": false,
     "Composer": "Duke Pearson",
     "Rhythm": "Medium Up Swing",
     "TimeSignature": "4/4",
@@ -19080,6 +19114,7 @@
   },
   {
     "Title": "Is You Is Or Is You Ain't (Ma' Baby)",
+    "RealBookSlug": "is-you-is-or-is-you-aint-my-baby",
     "Composer": "Austin-Jordan",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -19147,6 +19182,7 @@
   },
   {
     "Title": "Island Birdie",
+    "HasRealBook": false,
     "Composer": "McCoy Tyner",
     "Key": "Eb",
     "Rhythm": "Calypso",
@@ -19175,6 +19211,7 @@
   },
   {
     "Title": "Isn't It A Pity",
+    "HasRealBook": false,
     "Composer": "George Gershwin",
     "Rhythm": "Ballad",
     "TimeSignature": "4/4",
@@ -19238,11 +19275,11 @@
           "Chords": "Fm,Fm/Eb|Dm7b5,G7b9|Cm,Cm/Bb|Cm/A,Abm6|Gm7,Gb7|Fm7,Bb7|Eb6,Abm6|Eb6"
         }
       }
-    ],
-    "RealBookPage": 216
+    ]
   },
   {
     "Title": "Isn't This A Lovely Day (To Be Caught In The Rain)",
+    "HasRealBook": false,
     "Composer": "Irving Berlin",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -19292,8 +19329,7 @@
           "Chords": "C7|C7|C7|C7|F7|Bb7|C7|A7|Ab7|G7|C7,A7|Gb7,Eb7"
         }
       }
-    ],
-    "RealBookPage": 219
+    ]
   },
   {
     "Title": "Israel",
@@ -19307,8 +19343,7 @@
           "Chords": "Dm|Dmb6|Dm6|D7#9|Gm(Gm7),Gm/maj7|Gm7(C7),Gm6|Dm7(Fmaj7),Em7|Fmaj7(Bbmaj7)|Bb7(Em7b5)|A7b9|Dm,F7|Bb7(A7b13),A7b13"
         }
       }
-    ],
-    "RealBookPage": 220
+    ]
   },
   {
     "Title": "It Ain't Necessarily So",
@@ -19404,8 +19439,7 @@
           "Chords": "Gm(Gm),Gm/F#|Gm/F(Gm/maj7),C7/E|Eb7(Gm7),D7|Gm|C7|C#07|Bb6|Bb6"
         }
       }
-    ],
-    "RealBookPage": 221
+    ]
   },
   {
     "Title": "It Had To Be You",
@@ -19511,6 +19545,7 @@
   },
   {
     "Title": "It Only Happens When I Dance With You",
+    "HasRealBook": false,
     "Composer": "Irving Berlin",
     "Rhythm": "Medium Up Swing",
     "TimeSignature": "4/4",
@@ -19533,6 +19568,7 @@
   },
   {
     "Title": "It Was So Good While It Lasted",
+    "HasRealBook": false,
     "Composer": "Poll-Ackers",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -19567,6 +19603,7 @@
   },
   {
     "Title": "It's A Big Wide Wonderful World",
+    "HasRealBook": false,
     "Composer": "John Rox",
     "Key": "Ab",
     "Rhythm": "Waltz",
@@ -19628,6 +19665,7 @@
   },
   {
     "Title": "It's A Dance",
+    "HasRealBook": false,
     "Composer": "Michel Petrucciani",
     "Rhythm": "Waltz",
     "TimeSignature": "3/4",
@@ -19659,6 +19697,7 @@
   },
   {
     "Title": "It's A Good Day",
+    "HasRealBook": false,
     "Composer": "Peggy Lee",
     "Rhythm": "Medium Up Swing",
     "TimeSignature": "4/4",
@@ -19715,6 +19754,7 @@
   },
   {
     "Title": "It's A Raggy Waltz",
+    "HasRealBook": false,
     "Composer": "Dave Brubeck",
     "Key": "G",
     "Rhythm": "Waltz",
@@ -19861,8 +19901,7 @@
           "Chords": "Fm7,Bb7|Ebmaj7,C7|Fm7,Bb7|Bbm7,Eb7|Abmaj7|Db7|Cm7,F7,Fm7,Bb7|Eb6"
         }
       }
-    ],
-    "RealBookPage": 222
+    ]
   },
   {
     "Title": "It's Impossible",
@@ -19888,6 +19927,7 @@
   },
   {
     "Title": "It's Just Talk",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "C#min",
     "Rhythm": "Latin",
@@ -20060,6 +20100,7 @@
   },
   {
     "Title": "Jackie-ing",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -20075,6 +20116,7 @@
   },
   {
     "Title": "Jaco",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "Cmin",
     "Rhythm": "Even 8ths",
@@ -20114,6 +20156,7 @@
   },
   {
     "Title": "James",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "D",
     "Rhythm": "Bossa Nova",
@@ -20165,6 +20208,7 @@
   },
   {
     "Title": "Jazz Folk",
+    "HasRealBook": false,
     "Composer": "John Abercrombie",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -20226,6 +20270,7 @@
   },
   {
     "Title": "Jeannie's Song",
+    "HasRealBook": false,
     "Composer": "Marchel Ivery",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -20313,8 +20358,7 @@
           "Chords": "Cm7,F7|Bb6,Gm7|Cm7,F7|Bb6,Gm7|Cm7,F7|Ab7,G7|Cm7,F7|Bb6,G7|Cm7,F7|Bb6"
         }
       }
-    ],
-    "RealBookPage": 171
+    ]
   },
   {
     "Title": "Jersey Bounce",
@@ -20477,11 +20521,11 @@
           "Chords": "D7,G7|Cm6|F7,Bb7|Ebmaj7|D7,G7|Cm6|Ab7|Ab7"
         }
       }
-    ],
-    "RealBookPage": 224
+    ]
   },
   {
     "Title": "Joshua",
+    "HasRealBook": false,
     "Composer": "Victor Feldman",
     "Key": "Dmin",
     "Rhythm": "Up Tempo Swing",
@@ -20547,8 +20591,7 @@
           "Chords": "Fmaj7|Gm7,C7|Fmaj7|Bbm7,Eb7|Am7,Ab7|Gm7,C7|Fmaj7|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 226
+    ]
   },
   {
     "Title": "Juju",
@@ -20562,8 +20605,7 @@
           "Chords": "B7#5|B7#5|B7#5|B7#5|B7#5|B7#5|B7#5|B7#5|Bb7#5|Bb7#5|A7|A7|Abmaj7|Abmaj7|Em7|Em7|Fmaj7|Fmaj7|Bm7|Bm7|Fmaj7|Fmaj7|Bm7|Bm7"
         }
       }
-    ],
-    "RealBookPage": 227
+    ]
   },
   {
     "Title": "Jumpin With Symphony Sid",
@@ -20600,6 +20642,7 @@
   },
   {
     "Title": "Just A-Sittin' And A-Rockin",
+    "HasRealBook": false,
     "Composer": "Ellington-Strayhorn-Gaines",
     "Key": "Ab",
     "Rhythm": "Slow Swing",
@@ -20682,6 +20725,7 @@
   },
   {
     "Title": "Just In Tune",
+    "HasRealBook": false,
     "Composer": "John Abercrombie",
     "Rhythm": "Medium Up Swing",
     "TimeSignature": "4/4",
@@ -20710,6 +20754,7 @@
   },
   {
     "Title": "Just One More Chance",
+    "HasRealBook": false,
     "Composer": "Johnston-Coslow",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -20740,8 +20785,7 @@
           "Chords": "Gmaj7|Gmaj7|Am7,D7|Am7,D7|Am7,D7|Am7,D7|G6,Eb7,D7,|G6"
         }
       }
-    ],
-    "RealBookPage": 231
+    ]
   },
   {
     "Title": "Just One Of Those Things",
@@ -20848,6 +20892,7 @@
   },
   {
     "Title": "Kary's Trance",
+    "HasRealBook": false,
     "Composer": "Lee Konitz",
     "Key": "Amin",
     "Rhythm": "Medium Up Swing",
@@ -20876,6 +20921,7 @@
   },
   {
     "Title": "Katrina Ballerina",
+    "HasRealBook": false,
     "Composer": "Woody Shaw",
     "Key": "Gmin",
     "Rhythm": "Waltz",
@@ -20916,6 +20962,7 @@
   },
   {
     "Title": "Keepin' Myself For You",
+    "HasRealBook": false,
     "Composer": "Vincent Youmans",
     "Key": "Eb",
     "Rhythm": "Ballad",
@@ -20965,6 +21012,7 @@
   },
   {
     "Title": "Kids Are Pretty People",
+    "HasRealBook": false,
     "Composer": "Thad Jones",
     "Key": "Dmin",
     "Rhythm": "Slow Swing",
@@ -21060,6 +21108,7 @@
   },
   {
     "Title": "La Fiesta",
+    "RealBookSlug": "la-fiesta-juan-marquez",
     "Composer": "Chick Corea",
     "Key": "A",
     "Rhythm": "Latin",
@@ -21158,6 +21207,7 @@
   },
   {
     "Title": "Ladies In Mercedes",
+    "HasRealBook": false,
     "Composer": "Steve Swallow",
     "Key": "G",
     "Rhythm": "Bossa Nova",
@@ -21206,8 +21256,7 @@
           "Chords": "Cmaj7|Cmaj7|Fm7|Bb7|Cmaj7|Cmaj7|Bbm7|Eb7|Abmaj7|Abmaj7|Am7|D7|Dm7|G7|Cmaj7,Ebmaj7|Abmaj7,Dbmaj7"
         }
       }
-    ],
-    "RealBookPage": 232
+    ]
   },
   {
     "Title": "Lady is a Tramp, The",
@@ -21274,8 +21323,7 @@
           "Chords": "Fm6"
         }
       }
-    ],
-    "RealBookPage": 235
+    ]
   },
   {
     "Title": "Lady's In Love With You, The",
@@ -21307,6 +21355,7 @@
   },
   {
     "Title": "Lakes",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "D",
     "Rhythm": "Even 8ths",
@@ -21382,8 +21431,7 @@
           "Chords": "Dm,,Dm/C,Bb|Am7,Dm7|Bm7b5|Bbm7,Eb7|Fmaj7,Dm7|Db7,C7|Fmaj7|Gm7b5,C7b9"
         }
       }
-    ],
-    "RealBookPage": 236
+    ]
   },
   {
     "Title": "Lamp Is Low, The",
@@ -21475,6 +21523,7 @@
   },
   {
     "Title": "Last Train Home",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "Bb",
     "Rhythm": "Even 8ths",
@@ -21582,6 +21631,7 @@
   },
   {
     "Title": "Lazy Bird",
+    "HasRealBook": false,
     "Composer": "John Coltrane",
     "Key": "G",
     "Rhythm": "Up Tempo Swing",
@@ -21619,8 +21669,7 @@
           "Chords": "F7#11|Eb7|Am7|D7b9|Gmaj7|C7b9|Fmaj7|Bb7b9|Eb7|Abmaj7|Db7#11"
         }
       }
-    ],
-    "RealBookPage": 238
+    ]
   },
   {
     "Title": "Lazy River",
@@ -21640,8 +21689,7 @@
           "Chords": "D7|D7,Db7,C7,F#0|G7|G7,Ab7,G7,|Bb6,B07|F6/C,D7|G7,C7|F6,D7|G7,C7|F6,A7"
         }
       }
-    ],
-    "RealBookPage": 239
+    ]
   },
   {
     "Title": "Lazybones",
@@ -21679,6 +21727,7 @@
   },
   {
     "Title": "Leaving",
+    "HasRealBook": false,
     "Composer": "Richie Beirach",
     "Key": "Bb",
     "Rhythm": "Even 8ths",
@@ -21727,6 +21776,7 @@
   },
   {
     "Title": "Lennie-Bird",
+    "HasRealBook": false,
     "Composer": "Lennie Tristano",
     "Key": "G",
     "Rhythm": "Medium Up Swing",
@@ -21864,6 +21914,7 @@
   },
   {
     "Title": "Let's Call This",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -21920,6 +21971,7 @@
   },
   {
     "Title": "Let's Do It (Let's Fall In Love)",
+    "RealBookSlug": "lets-do-it",
     "Composer": "Cole Porter",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -22055,6 +22107,7 @@
   },
   {
     "Title": "Let's Get Lost",
+    "HasRealBook": false,
     "Composer": "Jimmy McHugh",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -22083,6 +22136,7 @@
   },
   {
     "Title": "Li'l Darling",
+    "RealBookSlug": "lil-darlin",
     "Composer": "Neal Hefti",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -22142,6 +22196,7 @@
   },
   {
     "Title": "Like A Lover",
+    "HasRealBook": false,
     "Composer": "Dori Caymmi-Nelson Motta",
     "Rhythm": "Bossa Nova",
     "TimeSignature": "4/4",
@@ -22188,8 +22243,7 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 240
+    ]
   },
   {
     "Title": "Like Sonny",
@@ -22219,6 +22273,7 @@
   },
   {
     "Title": "Lily of The Valley",
+    "HasRealBook": false,
     "Composer": "Traditional",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -22240,6 +22295,7 @@
   },
   {
     "Title": "Limbo",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Rhythm": "Waltz",
     "TimeSignature": "3/4",
@@ -22270,8 +22326,7 @@
           "Chords": "Db7|Db7|Db7|Db7|Bb7|Bb7|Bb7|Bb7|Ab6|F7|Bbm7|Dbm6|Ab6/C,B07|Bbm7,Eb7|Ab6|Ab6"
         }
       }
-    ],
-    "RealBookPage": 241
+    ]
   },
   {
     "Title": "Line For Lyons",
@@ -22337,6 +22392,7 @@
   },
   {
     "Title": "Litha",
+    "HasRealBook": false,
     "Composer": "Chick Corea",
     "Key": "D",
     "Rhythm": "Up Tempo Swing",
@@ -22354,8 +22410,7 @@
           "Chords": "Em7|Em7|Em7|Em7|Em7|Em7|Em7|Em7|Bb7sus|Bb7sus|Bb7sus|Bb7sus|Bb7sus|Bb7sus|Bb7sus|Bb7sus|Am7|Am7|Am7|Am7|Am7|Am7|Am7|Am7|Eb7sus|Eb7sus|Eb7sus|Eb7sus|Eb7sus|Eb7sus|Eb7sus|Eb7sus"
         }
       }
-    ],
-    "RealBookPage": 245
+    ]
   },
   {
     "Title": "Little B's Poem",
@@ -22373,6 +22428,7 @@
   },
   {
     "Title": "Little Boat (O Barquinho)",
+    "HasRealBook": false,
     "Composer": "Roberto Menescal",
     "Key": "Bb",
     "Rhythm": "Bossa Nova",
@@ -22387,6 +22443,7 @@
   },
   {
     "Title": "Little Chicago Fire",
+    "HasRealBook": false,
     "Composer": "Frank Foster",
     "Key": "Bb",
     "Rhythm": "Up Tempo Swing",
@@ -22491,6 +22548,7 @@
   },
   {
     "Title": "Little Peace In C For You",
+    "HasRealBook": false,
     "Composer": "Michel Petrucciani",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -22523,6 +22581,7 @@
   },
   {
     "Title": "Little Rootie Tootie",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -22610,8 +22669,7 @@
           "Chords": "Fm|C7/E|Ebm6|Dbmaj7|G7|C7|F6|F6"
         }
       }
-    ],
-    "RealBookPage": 247
+    ]
   },
   {
     "Title": "Little Willie Leaps",
@@ -22638,6 +22696,7 @@
   },
   {
     "Title": "Liza",
+    "RealBookSlug": "liza-all-the-clouds-ll-roll-away",
     "Composer": "George Gershwin",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -22705,6 +22764,7 @@
   },
   {
     "Title": "Lone Jack (Page 1)",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "Bbmin",
     "Rhythm": "Samba",
@@ -22732,6 +22792,7 @@
   },
   {
     "Title": "Lone Jack (Page 2 - Solos)",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "Bbmin",
     "Rhythm": "Samba",
@@ -22754,6 +22815,7 @@
   },
   {
     "Title": "Lonely Dreams",
+    "HasRealBook": false,
     "Composer": "Terry Gibbs",
     "Key": "Bb",
     "Rhythm": "Ballad",
@@ -22853,8 +22915,7 @@
           "Chords": "Cm7|F7|Bbmaj7|Bbm6,Eb7|F6/A,Ab07|Gm7,C7|F6|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 248
+    ]
   },
   {
     "Title": "Lonnie's Lament",
@@ -22875,8 +22936,7 @@
           "Chords": "Cm7,Bb7|Ebmaj7,Abmaj7|Ab7,A7|Ab7,G7b9|Cm7,Dm7|Ebmaj7,G7#9|Cm7,Dm7|Ebmaj7,Dm7"
         }
       }
-    ],
-    "RealBookPage": 249
+    ]
   },
   {
     "Title": "Look For The Silver Lining",
@@ -23005,11 +23065,11 @@
           "Chords": "Ebmaj7|Gm7,C7b9|Fm7|Emaj7#11|Ebmaj7|Abm7,Db7b9|Gbmaj7|Emaj7#11|Ebmaj7|Ebmaj7"
         }
       }
-    ],
-    "RealBookPage": 250
+    ]
   },
   {
     "Title": "Looking Up",
+    "HasRealBook": false,
     "Composer": "Michel Petrucciani",
     "Key": "A",
     "Rhythm": "Latin",
@@ -23035,6 +23095,7 @@
   },
   {
     "Title": "Loop, The",
+    "HasRealBook": false,
     "Composer": "Chick Corea",
     "Key": "F",
     "Rhythm": "Waltz",
@@ -23121,6 +23182,7 @@
   },
   {
     "Title": "Love Is The Sweetest Thing",
+    "HasRealBook": false,
     "Composer": "Ray Noble",
     "Key": "D",
     "Rhythm": "Medium Swing",
@@ -23152,8 +23214,7 @@
           "Chords": "D6,Bm7|Em7,A7|D6,Bm7|Em7,A7|Am7,D7|Gmaj7,Em7|Bm7,,E7,A7|D6"
         }
       }
-    ],
-    "RealBookPage": 251
+    ]
   },
   {
     "Title": "Love Me Or Leave Me",
@@ -23225,6 +23286,7 @@
   },
   {
     "Title": "Love Vibrations",
+    "HasRealBook": false,
     "Composer": "Horace Silver",
     "Key": "Eb",
     "Rhythm": "Bossa Nova",
@@ -23419,8 +23481,7 @@
           "Chords": "Gmaj7|Gm7|D/F#|F07|Em7|Bb7,A7|Dmaj7|Dmaj7,Ebmaj7#11"
         }
       }
-    ],
-    "RealBookPage": 252
+    ]
   },
   {
     "Title": "Lullaby In Rhythm",
@@ -23490,8 +23551,7 @@
           "Chords": "Fm,Dm7b5|G7,C7|Fm|Bbm7,Eb7|Cm7,Fm7|Bbm7,Eb7|Abmaj7,Eb7|Ab6,,Gm7b5,C7"
         }
       }
-    ],
-    "RealBookPage": 253
+    ]
   },
   {
     "Title": "Lullaby Of The Leaves",
@@ -23594,8 +23654,7 @@
           "Chords": "Dbmaj7,D7#11|Dbmaj7,D7#11|Db6,,C7,B7|Fm7,Bb7|F#m7,B7|A7#5,Ab7|Dbmaj7,Gb7|Fm7,Bb7|F#m7,B7|A7#5,Ab7|Ab7,A7,Bb7,B7|C7,D7,Db,Ab7|Dbmaj7,D7#11|Dbmaj7,D7#11"
         }
       }
-    ],
-    "RealBookPage": 255
+    ]
   },
   {
     "Title": "Lyresto",
@@ -23627,6 +23686,7 @@
   },
   {
     "Title": "Ma Belle Hélène",
+    "HasRealBook": false,
     "Composer": "Kenny Wheeler",
     "Rhythm": "Medium Up Swing",
     "TimeSignature": "4/4",
@@ -23661,6 +23721,7 @@
   },
   {
     "Title": "Mahjong",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Key": "Fmin",
     "Rhythm": "Latin",
@@ -23697,11 +23758,11 @@
           "Chords": "Fm11|Eb69|Fm11|Eb69|Fm11|Eb69|Fm11|Eb69"
         }
       }
-    ],
-    "RealBookPage": 257
+    ]
   },
   {
     "Title": "Maiden Voyage",
+    "RealBookSlug": "maiden-voyage-3",
     "Composer": "Herbie Hancock",
     "Key": "D",
     "Rhythm": "Even 8ths",
@@ -23726,8 +23787,7 @@
           "Chords": "D9sus|D9sus|D9sus|D9sus|F9sus|F9sus|F9sus|F9sus"
         }
       }
-    ],
-    "RealBookPage": 258
+    ]
   },
   {
     "Title": "Make Someone Happy",
@@ -23753,6 +23813,7 @@
   },
   {
     "Title": "Making Whoopee",
+    "RealBookSlug": "makin-whoopee",
     "Composer": "Walter Donaldson",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -23890,6 +23951,7 @@
   },
   {
     "Title": "Manha De Carnaval (Black Orpheus)",
+    "RealBookSlug": "manha-de-carnaval",
     "Composer": "Luiz Bonfa",
     "Key": "Amin",
     "Rhythm": "Bossa Nova",
@@ -23912,8 +23974,7 @@
           "Chords": "Am|Dm7,Am7|Dm7,Am7|Dm7,Em7|Am"
         }
       }
-    ],
-    "RealBookPage": 46
+    ]
   },
   {
     "Title": "Manhattan",
@@ -23950,6 +24011,7 @@
   },
   {
     "Title": "Manoir De Mes Rêves (Django's Castle)",
+    "HasRealBook": false,
     "Composer": "Django Reinhardt",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -24040,6 +24102,7 @@
   },
   {
     "Title": "Masquerade Is Over, The",
+    "HasRealBook": false,
     "Composer": "Allie Wrubel",
     "Key": "Eb",
     "Rhythm": "Ballad",
@@ -24074,6 +24137,7 @@
   },
   {
     "Title": "Maybe I Should Change My Ways",
+    "HasRealBook": false,
     "Composer": "Duke Ellington",
     "Key": "Bb",
     "Rhythm": "Ballad",
@@ -24127,6 +24191,7 @@
   },
   {
     "Title": "Maze, The",
+    "HasRealBook": false,
     "Composer": "Herbie Hancock",
     "Key": "Emin",
     "Rhythm": "Medium Swing",
@@ -24165,6 +24230,7 @@
   },
   {
     "Title": "Mc Jolt",
+    "HasRealBook": false,
     "Composer": "Richie Beirach",
     "Key": "Ebmin",
     "Rhythm": "Medium Up Swing",
@@ -24274,11 +24340,11 @@
           "Chords": "Em7,A7b13|Dm7,G7|C6|Dm7,G7"
         }
       }
-    ],
-    "RealBookPage": 263
+    ]
   },
   {
     "Title": "Memories Of Tomorrow",
+    "HasRealBook": false,
     "Composer": "Keith Jarrett",
     "Key": "Amin",
     "Rhythm": "Even 8ths",
@@ -24296,8 +24362,7 @@
           "Chords": "D/F#|F|C|Ebmaj7,A7|Abmaj7,Gm|Fm7|Bb9sus|C|E7sus,E7|Am,Fm/Ab|Cmaj7/G,D/F#|Fmaj7,Fm(Fsus)|C/G|G9sus|C|E7sus,E7"
         }
       }
-    ],
-    "RealBookPage": 264
+    ]
   },
   {
     "Title": "Memories Of You",
@@ -24405,6 +24470,7 @@
   },
   {
     "Title": "Midnight Mood",
+    "HasRealBook": false,
     "Composer": "Joe Zawinul",
     "Key": "Db",
     "Rhythm": "Waltz",
@@ -24415,8 +24481,7 @@
           "Chords": "Dbmaj7|Ebm7b5/Db|Dbmaj7|Ebm7b5/Db|Dbmaj7|Ebm7b5/Db|Dbmaj7|G7b5b9|Gbmaj7|C7#9|Fm7|Bbm7|Ebm7|Ebm7/Ab|Abm7/Db|Abm7/Db,,G7b5b9,G7b5b9|Gbmaj7|C7#9|Fm7|Bb7#9|Ebm7|Ab7|Dbmaj7|Ebm7b5/Db"
         }
       }
-    ],
-    "RealBookPage": 266
+    ]
   },
   {
     "Title": "Midnight Sun",
@@ -24454,6 +24519,7 @@
   },
   {
     "Title": "Milano",
+    "HasRealBook": false,
     "Composer": "John Lewis",
     "Rhythm": "Slow Swing",
     "TimeSignature": "4/4",
@@ -24489,8 +24555,7 @@
           "Chords": "Em7,A7#5|Dm7,G7b9|C6"
         }
       }
-    ],
-    "RealBookPage": 269
+    ]
   },
   {
     "Title": "Miles Ahead",
@@ -24520,6 +24585,7 @@
   },
   {
     "Title": "Milestones (New)",
+    "HasRealBook": false,
     "Composer": "Miles Davis",
     "Key": "Gmin",
     "Rhythm": "Up Tempo Swing",
@@ -24553,6 +24619,7 @@
   },
   {
     "Title": "Milestones (Old)",
+    "HasRealBook": false,
     "Composer": "Miles Davis",
     "Key": "Bb",
     "Rhythm": "Medium Up Swing",
@@ -24586,6 +24653,7 @@
   },
   {
     "Title": "Mimi",
+    "HasRealBook": false,
     "Composer": "Richard Rogers",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -24647,6 +24715,7 @@
   },
   {
     "Title": "Minoat",
+    "HasRealBook": false,
     "Composer": "Mal Waldron",
     "Key": "Cmin",
     "Rhythm": "Ballad",
@@ -24682,6 +24751,7 @@
   },
   {
     "Title": "Minor Mishap",
+    "HasRealBook": false,
     "Composer": "Tommy Flanagan",
     "Key": "Bbmin",
     "Rhythm": "Medium Up Swing",
@@ -24734,6 +24804,7 @@
   },
   {
     "Title": "Minor Strain",
+    "HasRealBook": false,
     "Composer": "Bobby Timmons",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -24772,11 +24843,11 @@
           "Chords": "Fm/maj7|Fm6|Gm9|C13|Fm/maj7|Fm6|Cm9|F13|Bbm9|Eb13|Abm9|Db13|F#m9|B13|Gm9|C7b13"
         }
       }
-    ],
-    "RealBookPage": 270
+    ]
   },
   {
     "Title": "Mirror, Mirror",
+    "HasRealBook": false,
     "Composer": "Chick Corea",
     "Rhythm": "Waltz",
     "TimeSignature": "3/4",
@@ -24882,6 +24953,7 @@
   },
   {
     "Title": "Moments To Remember",
+    "HasRealBook": false,
     "Composer": "Robert Allen",
     "Key": "G",
     "Rhythm": "Ballad",
@@ -25052,6 +25124,7 @@
   },
   {
     "Title": "Moon Mist",
+    "HasRealBook": false,
     "Composer": "Ellington-Mercer",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -25143,6 +25216,7 @@
   },
   {
     "Title": "Moonchild",
+    "HasRealBook": false,
     "Composer": "Keith Jarrett",
     "Key": "Emin",
     "Rhythm": "Ballad",
@@ -25157,6 +25231,7 @@
   },
   {
     "Title": "Moondance",
+    "HasRealBook": false,
     "Composer": "Van Morrison",
     "Key": "Amin",
     "Rhythm": "Medium Swing",
@@ -25286,6 +25361,7 @@
   },
   {
     "Title": "Moonlight Saving Time",
+    "HasRealBook": false,
     "Composer": "Irving Kahal",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -25356,6 +25432,7 @@
   },
   {
     "Title": "Moontrane, The",
+    "HasRealBook": false,
     "Composer": "Woody Shaw",
     "Key": "D",
     "Rhythm": "Medium Swing",
@@ -25485,6 +25562,7 @@
   },
   {
     "Title": "Morgan The Pirate",
+    "HasRealBook": false,
     "Composer": "Lee Morgan",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -25521,6 +25599,7 @@
   },
   {
     "Title": "Morning",
+    "RealBookSlug": "morning-fischer",
     "Composer": "Clare Fischer",
     "Key": "Amin",
     "Rhythm": "Bossa Nova",
@@ -25660,8 +25739,7 @@
           "Chords": "Cm7|Cm7|Cm7|Cm7|Fm7|Fm7|Cm7|Cm7|Ab7|G7b13|Cm7|Cm7"
         }
       }
-    ],
-    "RealBookPage": 273
+    ]
   },
   {
     "Title": "My Baby Just Cares For Me",
@@ -25717,8 +25795,7 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 281
+    ]
   },
   {
     "Title": "My Favorite Things",
@@ -25752,8 +25829,7 @@
           "Chords": "G6|Cmaj7|G6|Cmaj7|Gmaj7|Cmaj7|F#m7b5|B7b9"
         }
       }
-    ],
-    "RealBookPage": 282
+    ]
   },
   {
     "Title": "My Foolish Heart",
@@ -25786,8 +25862,7 @@
           "Chords": "Gm7|Ebm7,Ab7|Bbmaj7,Ebmaj7|Ab7,G7|Cm7,G7|C7,F7|Bbmaj7,G7|Cm7,F7sus"
         }
       }
-    ],
-    "RealBookPage": 283
+    ]
   },
   {
     "Title": "My Funny Valentine",
@@ -25820,8 +25895,7 @@
           "Chords": "Cm6|Dm7b5(Cm/maj7/B),G7b9|Cm7(Cm7/Bb)|F7(Cm6/A)|Abmaj7|Dm7b5,G7b9|Cm7,B7|Bbm7,Eb7|Abmaj7|Fm7,Bb7|Eb6|Dm7b5,G7b9"
         }
       }
-    ],
-    "RealBookPage": 284
+    ]
   },
   {
     "Title": "My Heart Belongs To Daddy",
@@ -25909,6 +25983,7 @@
   },
   {
     "Title": "My Last Affair",
+    "HasRealBook": false,
     "Composer": "Haven Johnson",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -26006,6 +26081,7 @@
   },
   {
     "Title": "My Lucky Star",
+    "HasRealBook": false,
     "Composer": "DeSylva-Brown-Henderson",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -26146,8 +26222,7 @@
           "Chords": "Cmaj7,Am7|Dm7,,G7,G#0|Am7,Fmaj7|Em7,A7|Dm7,,G7(Bm7b5),G#0(E7)|Am7,D7|Dm7,G7|C6,G7"
         }
       }
-    ],
-    "RealBookPage": 285
+    ]
   },
   {
     "Title": "My Romance",
@@ -26179,11 +26254,11 @@
           "Chords": "Fmaj7,A7|Dm7,Dm7/C|Bm7b5,E7b9|Am7,Ab7|Cmaj7/G,Am7|Dm7,G7|C6,Am7|Dm7,G7"
         }
       }
-    ],
-    "RealBookPage": 286
+    ]
   },
   {
     "Title": "My Secret Love",
+    "HasRealBook": false,
     "Composer": "Roger Vogel",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -26235,8 +26310,7 @@
           "Chords": "Gm7|C7|Fmaj7|Fmaj7|Fm7|Bb7|C6/E,Eb07|Dm7,G7|Cmaj7|Cmaj7|Cmaj7,Dm7|Em7,Eb07|Dm7|G7|C6|Dm7,G7"
         }
       }
-    ],
-    "RealBookPage": 287
+    ]
   },
   {
     "Title": "My Ship",
@@ -26271,11 +26345,11 @@
           "Chords": "Fmaj7,D7|G7,C7|Fmaj7,D7|Bm7b5,Bb7|Am7,D7|Gm7,A7|Dm7,C7|F,F#0,Gm7,C7|Fmaj7,Dm7|Bbmaj7,Eb7|Am7,Ab7|Gm7,C7|F6|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 288
+    ]
   },
   {
     "Title": "My Song",
+    "HasRealBook": false,
     "Composer": "Keith Jarrett",
     "Rhythm": "Even 8ths",
     "TimeSignature": "4/4",
@@ -26341,11 +26415,11 @@
           "Chords": "C,Cmaj7|Gm7,C7|Fmaj7|Fmaj7,Fmaj7/E|Dm7|G7|Em7|Am7|Dm7|G7|F/C|C,(F/G)"
         }
       }
-    ],
-    "RealBookPage": 289
+    ]
   },
   {
     "Title": "Nacada",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "G",
     "Rhythm": "Ballad",
@@ -26400,8 +26474,7 @@
           "Chords": "Amaj7/Eb,Gmaj7/Eb|Abmaj7/Eb|Amaj7/Eb,Gmaj7/Eb|Abmaj7/Eb|Amaj7/Eb,Gmaj7/Eb|Abmaj7,Dbmaj7|Abmaj7,Dbmaj7|Abmaj7,Dbmaj7|Abmaj7"
         }
       }
-    ],
-    "RealBookPage": 290
+    ]
   },
   {
     "Title": "Nancy (With The Laughing Face)",
@@ -26463,11 +26536,11 @@
           "Chords": "Em7|Fmaj7|B7|Cmaj7|Am7|Fmaj7|Emaj7|Em7"
         }
       }
-    ],
-    "RealBookPage": 293
+    ]
   },
   {
     "Title": "Nascimento",
+    "HasRealBook": false,
     "Composer": "Barry Harris",
     "Rhythm": "Bossa Nova",
     "TimeSignature": "4/4",
@@ -26580,8 +26653,7 @@
           "Chords": "Abmaj7|Dbmaj7(Db7sus)|Gm7b5|C7b9|Bmaj7|Bmaj7#11|Bbm7b5|Eb7b9#11|Emaj7|A9sus|D7alt/Bb|Gb9sus|E9sus|Eb7#11|Bbm/maj7|Eb7#11"
         }
       }
-    ],
-    "RealBookPage": 294
+    ]
   },
   {
     "Title": "Never Let Me Go",
@@ -26612,6 +26684,7 @@
   },
   {
     "Title": "Never Will I Marry",
+    "HasRealBook": false,
     "Composer": "Frank Loesser",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -26622,11 +26695,11 @@
           "Chords": "Ebmaj7|Ebmaj7|Dm7|Dm7|Ebmaj7|Ebmaj7|Dm7|Ebmaj7(Gm7)|Abmaj7|Abmaj7|Am7,D7|Gm7|Em7,A7|Dmaj7,B7|Em7,A7|Dmaj7,Bb7|Ebmaj7|Ebmaj7|Dm7|Gm7|Cm7|Cm7|F7sus|Bbmaj7"
         }
       }
-    ],
-    "RealBookPage": 295
+    ]
   },
   {
     "Title": "Nevertheless",
+    "HasRealBook": false,
     "Composer": "Kalmar-Ruby",
     "Key": "Bb",
     "Rhythm": "Ballad",
@@ -26660,6 +26733,7 @@
   },
   {
     "Title": "New Picture",
+    "HasRealBook": false,
     "Composer": "Jimmy Heath",
     "Key": "Bb",
     "Rhythm": "Waltz",
@@ -26758,8 +26832,7 @@
           "Chords": "Bbm/maj7|Abm/maj7|Gb7|C7#5#9|F7#5|F7#5|Bbm/maj7,|"
         }
       }
-    ],
-    "RealBookPage": 296
+    ]
   },
   {
     "Title": "Nice 'n Easy",
@@ -26831,6 +26904,7 @@
   },
   {
     "Title": "Nicolette",
+    "HasRealBook": false,
     "Composer": "Kenny Wheeler",
     "Key": "Bb",
     "Rhythm": "Waltz",
@@ -26904,8 +26978,7 @@
           "Chords": "Gmaj7,Bb7/F|Ebmaj7,D7#5#9|Gmaj7,Bb7/F|Ebmaj7,D7#5#9|Gmaj7,Bb7/F|Ebmaj7,D7#5#9|Ebm7|Ab9|E13sus|E13sus|F13sus|F13sus|Gmaj7,Bb7/F|Ebmaj7,D7#5#9|Gmaj7,Bb7/F|Ebmaj7,D7#5#9"
         }
       }
-    ],
-    "RealBookPage": 297
+    ]
   },
   {
     "Title": "Night Has A Thousand Eyes, The",
@@ -26933,8 +27006,7 @@
           "Chords": "Cm7|F7|Bbmaj7|Bbmaj7|Bbm7|Eb7|Abmaj7|Abmaj7|Am7|D7sus|Gmaj7|Em7|Gmaj7/D|D7sus|Gmaj7/D|D7sus"
         }
       }
-    ],
-    "RealBookPage": 298
+    ]
   },
   {
     "Title": "Night We Called It A Day, The",
@@ -27029,6 +27101,7 @@
   },
   {
     "Title": "No Splice",
+    "HasRealBook": false,
     "Composer": "Lee Konitz",
     "Key": "Gmin",
     "Rhythm": "Medium Up Swing",
@@ -27097,11 +27170,11 @@
           "Chords": "F,A7|D7|Gm7,D7b9|Gm7,D7,Gm7,Gm7|Bb7,B07|F7,Eb7,D7,D7|G7|Db7,C7,F6,C7"
         }
       }
-    ],
-    "RealBookPage": 300
+    ]
   },
   {
     "Title": "Nostalgia In Times Square",
+    "HasRealBook": false,
     "Composer": "Charles Mingus",
     "Key": "F",
     "Rhythm": "Medium Up Swing",
@@ -27112,11 +27185,11 @@
           "Chords": "F7,Eb7|F7,Eb7|F7,Eb7|F7,Eb7|Abm7,Db7|Abm7,Db7|F7,Eb7|F7,Eb7|Dm7,G7|Cm7,F7|Bbm7,Eb7|F7"
         }
       }
-    ],
-    "RealBookPage": 303
+    ]
   },
   {
     "Title": "Nothing Personal",
+    "HasRealBook": false,
     "Composer": "Don Grolnick",
     "Key": "Gmin",
     "Rhythm": "Up Tempo Swing",
@@ -27170,11 +27243,11 @@
           "Chords": "Bbm6|D7/A|G6|G6|Ab7|G7|C|C|Cm6|Cm6|G6|G6|Bbm6|D7/A|G6,D7|G6"
         }
       }
-    ],
-    "RealBookPage": 304
+    ]
   },
   {
     "Title": "Nutty",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -27269,6 +27342,7 @@
   },
   {
     "Title": "Odd Couple, The",
+    "HasRealBook": false,
     "Composer": "Neal Hefti",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -27319,6 +27393,7 @@
   },
   {
     "Title": "Oh, Lady Be Good",
+    "RealBookSlug": "lady-be-good",
     "Composer": "George Gershwin",
     "Key": "G",
     "Rhythm": "Medium Up Swing",
@@ -27453,6 +27528,7 @@
   },
   {
     "Title": "Old Cape Cod",
+    "HasRealBook": false,
     "Composer": "Rothrock-Vakus-Jeffrey",
     "Key": "Eb",
     "Rhythm": "Ballad",
@@ -27505,8 +27581,7 @@
           "Chords": "Cm7|Fm7|Dm7b5,G7b9|Cm7|Cm7|Fm7|Bb7|Ebmaj7|Ebmaj7|Dm7b5|G7b9|Cm7|Abmaj7|D7|Dm7b5,G7b9|Cm7"
         }
       }
-    ],
-    "RealBookPage": 305
+    ]
   },
   {
     "Title": "Old Devil Moon",
@@ -27598,11 +27673,11 @@
           "Chords": "Bbmaj7,G7|Cm7,F7|Dm7,G7|Cm7,F7|Fm7,Bb7|Eb7,Ab7|Cm7,F7|Bb6"
         }
       }
-    ],
-    "RealBookPage": 306
+    ]
   },
   {
     "Title": "Oliloqui Valley",
+    "HasRealBook": false,
     "Composer": "Herbie Hancock",
     "Rhythm": "Even 8ths",
     "TimeSignature": "4/4",
@@ -27621,11 +27696,11 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 307
+    ]
   },
   {
     "Title": "On A Clear Day",
+    "HasRealBook": false,
     "Composer": "Burton Lane",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -27726,6 +27801,7 @@
   },
   {
     "Title": "On Broadway",
+    "HasRealBook": false,
     "Composer": "Mann-Weil-Stoller-Leiber",
     "Key": "F",
     "Rhythm": "Even 8ths",
@@ -27861,6 +27937,7 @@
   },
   {
     "Title": "Once I Loved",
+    "HasRealBook": false,
     "Composer": "Antonio-Carlos Jobim",
     "Key": "Dmin",
     "Rhythm": "Bossa Nova",
@@ -27879,8 +27956,7 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 308
+    ]
   },
   {
     "Title": "Once In A While",
@@ -27917,6 +27993,7 @@
   },
   {
     "Title": "Once Upon A Summertime (La Valse Des Lilas)",
+    "RealBookSlug": "once-upon-a-summertime",
     "Composer": "Legrand-Barclay-Marnay-Mercer",
     "Key": "Fmin",
     "Rhythm": "Waltz",
@@ -28093,6 +28170,7 @@
   },
   {
     "Title": "One Morning In May",
+    "HasRealBook": false,
     "Composer": "Hoagy Carmichael",
     "Key": "G",
     "Rhythm": "Up Tempo Swing",
@@ -28145,8 +28223,7 @@
           "Chords": "Dm7|Db7|Cm7|B7#11|Dm7|Db7|Cm7|B7#11|Fm7|Bb7|Ebmaj7|Ab7|Db6|C7|Bmaj7|Bb6"
         }
       }
-    ],
-    "RealBookPage": 311
+    ]
   },
   {
     "Title": "Only Trust Your Heart",
@@ -28186,11 +28263,11 @@
           "Chords": "Dm7|Fm7,Bb7|Cmaj7|Em7,A7b9|Ab7#11|Fmaj7/G,G7b9|C6|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 312
+    ]
   },
   {
     "Title": "Onmo",
+    "HasRealBook": false,
     "Composer": "Kenny Wheeler",
     "Key": "Db",
     "Rhythm": "Medium Up Swing",
@@ -28253,6 +28330,7 @@
   },
   {
     "Title": "Orange Colored Sky",
+    "HasRealBook": false,
     "Composer": "DeLugg-Stein",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -28317,8 +28395,7 @@
           "Chords": "Eb7|Am7b5,D7b9|Gmaj7|Am7,D7|Bm7,E7|Am7,D7|G6|Am7,D7"
         }
       }
-    ],
-    "RealBookPage": 314
+    ]
   },
   {
     "Title": "Our Delight",
@@ -28357,6 +28434,7 @@
   },
   {
     "Title": "Our Love is Here to Stay",
+    "RealBookSlug": "love-is-here-to-stay",
     "Composer": "George Gershwin",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -28419,8 +28497,7 @@
           "Chords": "Am7|E7b9|Am7|Cm6|Bm7,Bb07|Am7,D7|G6|Am7,D7"
         }
       }
-    ],
-    "RealBookPage": 315
+    ]
   },
   {
     "Title": "Out Of This World",
@@ -28453,6 +28530,7 @@
   },
   {
     "Title": "Over The Rainbow (Somewhere)",
+    "RealBookSlug": "over-the-rainbow",
     "Composer": "Harold Arlen",
     "Key": "Eb",
     "Rhythm": "Ballad",
@@ -28487,6 +28565,7 @@
   },
   {
     "Title": "P.S. I Love You",
+    "RealBookSlug": "ps-i-love-you",
     "Composer": "Gordon Jenkins",
     "Key": "Eb",
     "Rhythm": "Ballad",
@@ -28518,11 +28597,11 @@
           "Chords": "Eb6|Gm7,C7|Fm7,Bb7|Gm7b5,C7b9|F7|Fm7,Bb7|Eb6,Db7|Eb6"
         }
       }
-    ],
-    "RealBookPage": 330
+    ]
   },
   {
     "Title": "Palo Alto",
+    "HasRealBook": false,
     "Composer": "Lee Konitz",
     "Key": "F",
     "Rhythm": "Up Tempo Swing",
@@ -28588,8 +28667,7 @@
           "Chords": "Fmaj7,D7|G7|C7|F6|F/A,Fm/A|C/G,A7|G7|C7|Gm7,C7|F6|Gm7,C7|A7|Bb,B07|F,A7,D7,D7|Gm7,C7|F6"
         }
       }
-    ],
-    "RealBookPage": 316
+    ]
   },
   {
     "Title": "Parisian Thoroughfare",
@@ -28663,6 +28741,7 @@
   },
   {
     "Title": "Passion Dance",
+    "HasRealBook": false,
     "Composer": "McCoy Tyner",
     "Key": "F",
     "Rhythm": "Up Tempo Swing",
@@ -28681,8 +28760,7 @@
           "Chords": "Bb7b13sus|Bb7b13sus|Bb7b13sus|Bb7b13sus|Bb7b13sus|Bb7b13sus|Bb7b13sus|Bb7b13sus|Ebm11/Bb|Ebm11/Bb|Ebm11/Bb|Ebm11/Bb|Ebm11/Bb|Ebm11/Bb|Db/B,C7#9|C7#9"
         }
       }
-    ],
-    "RealBookPage": 317
+    ]
   },
   {
     "Title": "Passion Flower",
@@ -28710,11 +28788,11 @@
           "Chords": "F#9b5|F9b5|F#9b5|F9b5|E7b13,Eb13|D9,D7b9|G69|G69"
         }
       }
-    ],
-    "RealBookPage": 318
+    ]
   },
   {
     "Title": "Passport",
+    "HasRealBook": false,
     "Composer": "Charlie Parker",
     "Key": "Bb",
     "Rhythm": "Up Tempo Swing",
@@ -28760,8 +28838,7 @@
           "Chords": "Am7b5,D7b9|Gm7,C7|Bmaj7,,Cm7b5,F7|Bbmaj7|Bm7,E7|Amaj7,F#m7|Ebm7b5,Ab7|Dbmaj7|C7alt,B7#11|Bbmaj7"
         }
       }
-    ],
-    "RealBookPage": 319
+    ]
   },
   {
     "Title": "Peacocks, The",
@@ -28843,6 +28920,7 @@
   },
   {
     "Title": "Peggy's Blue Skylight",
+    "HasRealBook": false,
     "Composer": "Charles Mingus",
     "Key": "Db",
     "Rhythm": "Medium Swing",
@@ -28867,8 +28945,7 @@
           "Chords": "Db7sus|C7#9|B13|Bb7|Ebm7|Ab13|Dbmaj7|Dbmaj7"
         }
       }
-    ],
-    "RealBookPage": 320
+    ]
   },
   {
     "Title": "Pennies From Heaven",
@@ -28931,8 +29008,7 @@
           "Chords": "Am7|D7|Gmaj7|Gmaj7|Am7|D7|Gmaj7|Gmaj7|Dm7|G7|Cm7|F7|Am7|D7|Gmaj7|Gmaj7"
         }
       }
-    ],
-    "RealBookPage": 321
+    ]
   },
   {
     "Title": "Penthouse Serenade",
@@ -28967,8 +29043,7 @@
           "Chords": "Fmaj7|Ab07|Gm7|C7|Gm7,C7|Gm7,C7|F6,Eb7|F6"
         }
       }
-    ],
-    "RealBookPage": 322
+    ]
   },
   {
     "Title": "People",
@@ -29074,6 +29149,7 @@
   },
   {
     "Title": "Perhaps",
+    "RealBookSlug": "perhaps-parker",
     "Composer": "Charlie Parker",
     "Rhythm": "Up Tempo Swing",
     "TimeSignature": "4/4",
@@ -29129,8 +29205,7 @@
           "Chords": "Dm7,G7|Em7,A7|Dm7,G7|Cmaj7,A7|Dm7,G7|Cmaj7|E7#5|E7#5|Fmaj7,G7|Em7,A7|Dm7,G7|Gm7,C7|Fmaj7|B7#11|Bb7|A7#5|Dm7,G7|Em7,A7|Dm7,G7|Em7b5,A7b9|Dm7|G7|Cmaj7|Cmaj7,A7#5"
         }
       }
-    ],
-    "RealBookPage": 323
+    ]
   },
   {
     "Title": "Petit Fleur",
@@ -29167,6 +29242,7 @@
   },
   {
     "Title": "Pfrancing (No Blues)",
+    "RealBookSlug": "pfrancing",
     "Composer": "Miles Davis",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -29177,11 +29253,11 @@
           "Chords": "F7|Bb7|F7|Cm7,F7|Bb7|B07|F7|Am7,D7|Gm7|C7|F7,D7|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 324
+    ]
   },
   {
     "Title": "Phase Dance",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "Bmin",
     "Rhythm": "Even 8ths",
@@ -29243,6 +29319,7 @@
   },
   {
     "Title": "Ping Pong",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Rhythm": "Medium Up Swing",
     "TimeSignature": "4/4",
@@ -29271,6 +29348,7 @@
   },
   {
     "Title": "Pink Panther, The",
+    "HasRealBook": false,
     "Composer": "Henry Mancini",
     "Key": "Emin",
     "Rhythm": "Medium Swing",
@@ -29290,6 +29368,7 @@
   },
   {
     "Title": "Pinocchio",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Key": "Ebmin",
     "Rhythm": "Up Tempo Swing",
@@ -29300,11 +29379,11 @@
           "Chords": "Gbmaj7#11|Gbmaj7#11,Am9|Dbm69(Emaj7#11)|Dbm69,Am9|Dmaj7#5|Bm/maj7|Gm/maj7|Gm/maj7|Gm6(Bbmaj7#11)|Ebmaj7,Bm9|Gbmaj7#11|Gbmaj7#11|C#m9|Em9|Ebmaj7#5(B7alt)|F#13|F#m9|F#m9"
         }
       }
-    ],
-    "RealBookPage": 325
+    ]
   },
   {
     "Title": "Played Twice",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -29366,6 +29445,7 @@
   },
   {
     "Title": "Polkadots And Moonbeams",
+    "RealBookSlug": "polka-dots-and-moonbeams",
     "Composer": "Jimmy Van-Heusen",
     "Key": "F",
     "Rhythm": "Ballad",
@@ -29434,6 +29514,7 @@
   },
   {
     "Title": "Popsicle Toes",
+    "HasRealBook": false,
     "Composer": "Michael Franks",
     "Key": "Amin",
     "Rhythm": "Medium Swing",
@@ -29540,11 +29621,11 @@
           "Chords": "D9,G9|C7,Fmaj7|B9,E9|A7,Dm7|Dm7,,G7,G#0|Am7,D13|Dm7,G7b9|Cmaj7,,Em7,A7"
         }
       }
-    ],
-    "RealBookPage": 328
+    ]
   },
   {
     "Title": "Pretend",
+    "HasRealBook": false,
     "Composer": "Douglas-Parman-Lavere",
     "Rhythm": "Ballad",
     "TimeSignature": "4/4",
@@ -29579,6 +29660,7 @@
   },
   {
     "Title": "Prince Of Darkness",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Key": "Cmin",
     "Rhythm": "Medium Up Swing",
@@ -29605,6 +29687,7 @@
   },
   {
     "Title": "Prism",
+    "HasRealBook": false,
     "Composer": "Keith Jarrett",
     "Key": "Gmin",
     "Rhythm": "Ballad",
@@ -29631,6 +29714,7 @@
   },
   {
     "Title": "Progression",
+    "HasRealBook": false,
     "Composer": "Lee Konitz",
     "Key": "F",
     "Rhythm": "Up Tempo Swing",
@@ -29821,6 +29905,7 @@
   },
   {
     "Title": "Questar",
+    "HasRealBook": false,
     "Composer": "Keith Jarrett",
     "Key": "Bb",
     "Rhythm": "Even 8ths",
@@ -29849,6 +29934,7 @@
   },
   {
     "Title": "Question And Answer",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "Dmin",
     "Rhythm": "Waltz",
@@ -29905,11 +29991,11 @@
           "Chords": "Am7,Fmaj7|E7,Am7|Dm7,G7,Cmaj7,|Bb7#11,A7#5|Dm7b5/Ab,,G7,E7|Am7,D7#11|Em7,Am7,Dm7,Gsus|Em7,Am7,F,Bb|Em7,Eb,Ab,Db|Cmaj9,,(Bm7b5),(E7)"
         }
       }
-    ],
-    "RealBookPage": 333
+    ]
   },
   {
     "Title": "Radio",
+    "HasRealBook": false,
     "Composer": "Steve Swallow",
     "Key": "F",
     "Rhythm": "Medium Up Swing",
@@ -29929,6 +30015,7 @@
   },
   {
     "Title": "Rainbow Connection, The",
+    "RealBookSlug": "rainbow-connection",
     "Composer": "Williams-Ascher",
     "Key": "G",
     "Rhythm": "Waltz",
@@ -30001,6 +30088,7 @@
   },
   {
     "Title": "Recado Bossa Nova",
+    "HasRealBook": false,
     "Composer": "Djalma Ferreira",
     "Key": "Gmin",
     "Rhythm": "Bossa Nova",
@@ -30029,6 +30117,7 @@
   },
   {
     "Title": "Recordame",
+    "RealBookSlug": "recorda-me",
     "Composer": "Joe Henderson",
     "Key": "Amin",
     "Rhythm": "Bossa Nova",
@@ -30044,8 +30133,7 @@
           "Chords": "Bbmaj7|Bbm7,Eb7|Abmaj7|Abm7,Db7|Gbmaj7|Gm7,C7|Fmaj7|E7#9"
         }
       }
-    ],
-    "RealBookPage": 334
+    ]
   },
   {
     "Title": "Red Clay",
@@ -30066,8 +30154,7 @@
           "Chords": "C#m7|Bm7,E7|Amaj7|D#m7b5,G#7b9"
         }
       }
-    ],
-    "RealBookPage": 335
+    ]
   },
   {
     "Title": "Red Top",
@@ -30117,11 +30204,11 @@
           "Chords": "Ab,Gb7,F7,E7|Bbm7,Eb7b9|Abmaj7,,Bbm7,Bm7|Cm7,F7b9|Gm7b5|Bbm7,Eb7b9|Abmaj7,Gb7|Abmaj7"
         }
       }
-    ],
-    "RealBookPage": 337
+    ]
   },
   {
     "Title": "Reincarnation Of A Lovebird",
+    "HasRealBook": false,
     "Composer": "Charles Mingus",
     "Key": "F#min",
     "Rhythm": "Medium Up Swing",
@@ -30157,8 +30244,7 @@
           "Chords": "F#m|Dmaj7|G#7|C#7#5|F#m|D9#11|G#7|C#7#5|F#m|D7#9|Bm7|Eb13|G#7#5#9|C#7#5|F#m|G#m7b5,C#7|Bm7|Ebmaj7|G#7|C#7#5#9|F#m|G#m7b5,C#7"
         }
       }
-    ],
-    "RealBookPage": 339
+    ]
   },
   {
     "Title": "Relaxin' At Camarillo",
@@ -30255,8 +30341,7 @@
           "Chords": "Gm7|Gm7|Am7b5|D7b9|Gm7,Gm7/F|Ebmaj7|Em7b5,Cm7|D7#9,Gm7"
         }
       }
-    ],
-    "RealBookPage": 341
+    ]
   },
   {
     "Title": "Robbin's Nest",
@@ -30464,8 +30549,7 @@
           "Chords": "Cm7b5,F7|Cm7b5,F7|F#m7,B7|F#m7,B7|Bm7,E7|Fm7,Bb7|Eb,Ab,Db,Gb|Bb7b5b9,(Eb7)|Ebmaj7#11"
         }
       }
-    ],
-    "RealBookPage": 342
+    ]
   },
   {
     "Title": "Route 66",
@@ -30519,11 +30603,11 @@
           "Chords": "Bb7b9|A7b5|Ab7b5|Db69"
         }
       }
-    ],
-    "RealBookPage": 343
+    ]
   },
   {
     "Title": "S.O.S.",
+    "RealBookSlug": "s-o-s-montgomery",
     "Composer": "Wes Montgomery",
     "Key": "Cmin",
     "Rhythm": "Up Tempo Swing",
@@ -30631,6 +30715,7 @@
   },
   {
     "Title": "Saga Of Harrison Crabfeathers, The",
+    "HasRealBook": false,
     "Composer": "Steve Kuhn",
     "Key": "Emin",
     "Rhythm": "Waltz",
@@ -30660,11 +30745,11 @@
           "Chords": "Cm7|Cm7|Cm7|Cm7|Abmaj7#11|Abmaj7#11|Abmaj7#11|Abmaj7#11|Fm7|Fm7|Fm7|Fm7|Cm7|Cm7|Cm7|Cm7"
         }
       }
-    ],
-    "RealBookPage": 345
+    ]
   },
   {
     "Title": "Sail Away",
+    "RealBookSlug": "sail-away-tom-harrell",
     "Composer": "Tom Harrell",
     "Rhythm": "Bossa Nova",
     "TimeSignature": "4/4",
@@ -30871,8 +30956,7 @@
           "Chords": "Dm7,G7|Dm7,G7|Em7,A7|Em7,A7|Am7,D7|Abm7,Db7|Cmaj7,F7|Em7,A7"
         }
       }
-    ],
-    "RealBookPage": 346
+    ]
   },
   {
     "Title": "Save Your Love For Me",
@@ -30915,6 +30999,7 @@
   },
   {
     "Title": "Say It (Over And Over Again)",
+    "HasRealBook": false,
     "Composer": "Frank Loesser",
     "Key": "Eb",
     "Rhythm": "Ballad",
@@ -30950,6 +31035,7 @@
   },
   {
     "Title": "Say the Brother's Name",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "Bb",
     "Rhythm": "Even 8ths",
@@ -30983,6 +31069,7 @@
   },
   {
     "Title": "Scene",
+    "RealBookSlug": "scene-tom-harrell",
     "Composer": "Tom Harrell",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -31047,8 +31134,7 @@
           "Chords": "Abmaj7|Db7|Eb6|Gm7,C7|F7|Fm7,Bb7|Eb6|Eb6(Gm7),(C7)"
         }
       }
-    ],
-    "RealBookPage": 347
+    ]
   },
   {
     "Title": "Scrapple From The Apple",
@@ -31083,11 +31169,11 @@
           "Chords": "Gm7|C7|Gm7|C7|Fmaj7,F7/A|Bbmaj7,B07|Fmaj7,Gm7|Am7,D7"
         }
       }
-    ],
-    "RealBookPage": 348
+    ]
   },
   {
     "Title": "Sea Journey",
+    "HasRealBook": false,
     "Composer": "Chick Corea",
     "Key": "Amin",
     "Rhythm": "Latin",
@@ -31132,11 +31218,11 @@
           "Chords": "Amb6|Am"
         }
       }
-    ],
-    "RealBookPage": 349
+    ]
   },
   {
     "Title": "Search For Peace",
+    "HasRealBook": false,
     "Composer": "McCoy Tyner",
     "Rhythm": "Ballad",
     "TimeSignature": "4/4",
@@ -31169,6 +31255,7 @@
   },
   {
     "Title": "Second Star To The Right, The",
+    "HasRealBook": false,
     "Composer": "Sammy Fain",
     "Key": "Eb",
     "Rhythm": "Slow Swing",
@@ -31254,6 +31341,7 @@
   },
   {
     "Title": "Segment",
+    "HasRealBook": false,
     "Composer": "Charlie Parker",
     "Key": "Bbmin",
     "Rhythm": "Up Tempo Swing",
@@ -31435,6 +31523,7 @@
   },
   {
     "Title": "Serene",
+    "HasRealBook": false,
     "Composer": "Eric Dolphy",
     "Key": "Eb",
     "Rhythm": "Slow Swing",
@@ -31468,6 +31557,7 @@
   },
   {
     "Title": "Serpent's Tooth",
+    "HasRealBook": false,
     "Composer": "Miles Davis",
     "Key": "Bb",
     "Rhythm": "Medium Up Swing",
@@ -31527,8 +31617,7 @@
           "Chords": "Ab6(Ab),(Fm7)|Ab6(Bbm7),(Eb7)|Ab6(Cm7),(F7)|Ab6(Bbm7),(Eb7)|Ab6(Ab),(Ab7/C)|Ab6(Db),(D07)|Ab6(Bbm7/Eb),(Eb7)|Ab6(Ab)"
         }
       }
-    ],
-    "RealBookPage": 351
+    ]
   },
   {
     "Title": "Seven Steps To Heaven",
@@ -31562,8 +31651,7 @@
           "Chords": "Fmaj7,Bb7|Em7b5,A7|Dm7,Ab7|G7|Gm7|C7|Eb6,E6|F6"
         }
       }
-    ],
-    "RealBookPage": 353
+    ]
   },
   {
     "Title": "Shadow Of Your Smile, The",
@@ -31588,6 +31676,7 @@
   },
   {
     "Title": "Shaw 'Nuff",
+    "RealBookSlug": "shawnuff",
     "Composer": "Charlie Parker",
     "Key": "Bb",
     "Rhythm": "Up Tempo Swing",
@@ -31738,6 +31827,7 @@
   },
   {
     "Title": "Si Si",
+    "HasRealBook": false,
     "Composer": "Charlie Parker",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -31752,6 +31842,7 @@
   },
   {
     "Title": "Sidewinder",
+    "RealBookSlug": "the-sidewinder",
     "Composer": "Lee Morgan",
     "Key": "Eb",
     "Rhythm": "Funk",
@@ -31762,8 +31853,7 @@
           "Chords": ",Eb7|,Eb7|,Eb7|,Eb7|,Eb7|,Eb7|,Eb7|,Eb7|,Ab7|,Ab7|,Ab7|,Ab7|,Eb7|,Eb7|,Eb7|,C7b9|,Bb7|,Bb7|,Bb7|,Bb7|,Eb7|,Eb7|Eb7,|"
         }
       }
-    ],
-    "RealBookPage": 352
+    ]
   },
   {
     "Title": "Silver's Serenade",
@@ -31842,6 +31932,7 @@
   },
   {
     "Title": "Sippin' At Bells",
+    "HasRealBook": false,
     "Composer": "Miles Davis",
     "Key": "F",
     "Rhythm": "Medium Up Swing",
@@ -31897,11 +31988,11 @@
           "Chords": "Cmaj7/G|C7b9/Gb|Fmaj7|Cadd9/E|Dm9|G7|Em7|Am7|D7|F#07|C/G|Caug/G#|Am7,G6|Fm7,Ebmaj7|Dbmaj7#11|Dbmaj7#11|Cmaj7#5|Db/C|Bb/C|B/C,C|Cmaj9"
         }
       }
-    ],
-    "RealBookPage": 357
+    ]
   },
   {
     "Title": "Skippy",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -31998,6 +32089,7 @@
   },
   {
     "Title": "Slipped Disc",
+    "HasRealBook": false,
     "Composer": "Benny Goodman",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -32162,6 +32254,7 @@
   },
   {
     "Title": "Sno' Peas",
+    "HasRealBook": false,
     "Composer": "Phil Markowitz",
     "Key": "Ebmin",
     "Rhythm": "Waltz",
@@ -32266,6 +32359,7 @@
   },
   {
     "Title": "So Many Stars",
+    "HasRealBook": false,
     "Composer": "Sergio Mendez",
     "Key": "F",
     "Rhythm": "Bossa Nova",
@@ -32301,6 +32395,7 @@
   },
   {
     "Title": "So Nice (Summer Samba)",
+    "HasRealBook": false,
     "Composer": "Marco Valles",
     "Key": "F",
     "Rhythm": "Bossa Nova",
@@ -32326,11 +32421,11 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 359
+    ]
   },
   {
     "Title": "So Tender",
+    "HasRealBook": false,
     "Composer": "Keith Jarrett",
     "Key": "A",
     "Rhythm": "Even 8ths",
@@ -32380,8 +32475,7 @@
           "Chords": "Dm11|Dm11|Dm11|Dm11|Dm11|Dm11|Dm11|Dm11"
         }
       }
-    ],
-    "RealBookPage": 361
+    ]
   },
   {
     "Title": "Social Call",
@@ -32459,8 +32553,7 @@
           "Chords": "Cm6|Cm6|Gm7|C7|Fmaj7|Fmaj7|Fm7|Bb7|Ebmaj7|Ebm7,Ab7|Dbmaj7|Dm7b5,G7b9"
         }
       }
-    ],
-    "RealBookPage": 360
+    ]
   },
   {
     "Title": "Solitude",
@@ -32494,8 +32587,7 @@
           "Chords": "Ebmaj7|Ebmaj7,Eb7|Abmaj7|Db7#11|Fm7|Bb7|Ebmaj7,E07|Fm7,Bb7"
         }
       }
-    ],
-    "RealBookPage": 363
+    ]
   },
   {
     "Title": "Some Enchanted Evening",
@@ -32583,8 +32675,7 @@
           "Chords": "Cmaj7,G7#5|Em7b5,A7b9|Dm7,Dm7b5|Ab7,G7|C7,B7,Bb7,Bb7|Am7b5,Ab7|C6/G,,D7,G7|C6,Dm7,G7,"
         }
       }
-    ],
-    "RealBookPage": 365
+    ]
   },
   {
     "Title": "Some Other Time",
@@ -32645,8 +32736,7 @@
           "Chords": "Fmaj7|Gm7,C7|Fmaj7|Bb7|Am7,D7|Gm7,C7|F6|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 366
+    ]
   },
   {
     "Title": "Someday My Prince Will Come",
@@ -32679,8 +32769,7 @@
           "Chords": "Fm7|Bb7|Ebmaj7|E07|Bbmaj7/F|G7|Cm7|F7"
         }
       }
-    ],
-    "RealBookPage": 364
+    ]
   },
   {
     "Title": "Someday You'll Be Sorry",
@@ -32765,8 +32854,7 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 369
+    ]
   },
   {
     "Title": "Sometimes I'm Happy",
@@ -32862,11 +32950,11 @@
           "Chords": "Eb7|Eb7|Fm7|Fm7|Eb7,Db7|C7|Fm7|Fm7"
         }
       }
-    ],
-    "RealBookPage": 370
+    ]
   },
   {
     "Title": "Song For My Lady",
+    "HasRealBook": false,
     "Composer": "McCoy Tyner",
     "Key": "Dmin",
     "Rhythm": "Medium Up Swing",
@@ -32896,6 +32984,7 @@
   },
   {
     "Title": "Song For Strayhorn",
+    "HasRealBook": false,
     "Composer": "Gerry Mulligan",
     "Key": "D",
     "Rhythm": "Ballad",
@@ -32961,8 +33050,7 @@
           "Chords": "Cmaj7|Eb07|Dm7|G7|Gm7|C7|Fmaj7|Bb7|Em7|A7|Dm7|G7|C6|A7|Dm7|G7"
         }
       }
-    ],
-    "RealBookPage": 371
+    ]
   },
   {
     "Title": "Sonnymoon For Two",
@@ -33044,8 +33132,7 @@
           "Chords": "Bbm7|Gb7,F7,E7,Eb7|Abmaj7|Ab7,G7,Gb7,F7|Bb7|Bbm7,Eb7|Ab6|Cm7b5,F7b9"
         }
       }
-    ],
-    "RealBookPage": 373
+    ]
   },
   {
     "Title": "Sorcerer, The",
@@ -33060,8 +33147,7 @@
           "Chords": "Dbmaj7|Dmaj7/Db|Em9|Fmaj7#11/E|Dbmaj7|Dmaj7|A13#11|D7b9|Abm7|Gm7|D/Eb(Ebm7)|Am7/D(Am7)|Cm7|Gm/maj7/A(Cm7)|A7sus(Em9)|G/Ab"
         }
       }
-    ],
-    "RealBookPage": 374
+    ]
   },
   {
     "Title": "Soul Eyes",
@@ -33132,6 +33218,7 @@
   },
   {
     "Title": "Sound Lee",
+    "HasRealBook": false,
     "Composer": "Lee Konitz",
     "Key": "Eb",
     "Rhythm": "Medium Up Swing",
@@ -33267,11 +33354,11 @@
           "Chords": "Cm7|Dbmaj7|Cm7|Dbmaj7|Cm7|Dbmaj7|Cm7|Dbmaj7,Ebm7|Em7,Cm7|Dm7,Bbm7|A7alt|Bbm7|A7alt|Bbm7"
         }
       }
-    ],
-    "RealBookPage": 375
+    ]
   },
   {
     "Title": "Spiral",
+    "HasRealBook": false,
     "Composer": "John Coltrane",
     "Key": "Bmin",
     "Rhythm": "Medium Up Swing",
@@ -33474,6 +33561,7 @@
   },
   {
     "Title": "Star Dust",
+    "RealBookSlug": "stardust",
     "Composer": "Hoagy Carmichael",
     "Key": "Db",
     "Rhythm": "Ballad",
@@ -33554,8 +33642,7 @@
           "Chords": "Dbmaj7,Db9#5|Gbmaj7,Eb7|Dbmaj7/Ab|Ab7sus,Eadd9/G#|Dbmaj7,Bb7|Eb7,,Ab7,G7"
         }
       }
-    ],
-    "RealBookPage": 378
+    ]
   },
   {
     "Title": "Stars Fell On Alabama",
@@ -33616,8 +33703,7 @@
           "Chords": "Em7b5|A7b9|Dm7b5|G7b9|Cm7b5|F7b9|Bbmaj7|Bbmaj7"
         }
       }
-    ],
-    "RealBookPage": 379
+    ]
   },
   {
     "Title": "Stolen Moments",
@@ -33645,8 +33731,7 @@
           "Chords": "Dm,D#m|Em,Fm|F#m,Fm|Em,Ebm|Dm7,D#07|C7/E,Fm|Cm|G7"
         }
       }
-    ],
-    "RealBookPage": 381
+    ]
   },
   {
     "Title": "Stompin' At The Savoy",
@@ -33681,8 +33766,7 @@
           "Chords": "Dbmaj7|Dbmaj7,Ab7|Dbmaj7|Dbmaj7,D07|Ebm7|Ab7|Db6|Ebm7,Ab7"
         }
       }
-    ],
-    "RealBookPage": 382
+    ]
   },
   {
     "Title": "Stormy Weather",
@@ -33721,6 +33805,7 @@
   },
   {
     "Title": "Straight Life",
+    "HasRealBook": false,
     "Composer": "Freddie Hubbard",
     "Key": "F",
     "Rhythm": "Latin",
@@ -33759,11 +33844,11 @@
           "Chords": "Bb7|Eb7|Bb7|Bb7|Eb7|Eb7|Bb7|Bb7|F7|F7|Bb7|F7"
         }
       }
-    ],
-    "RealBookPage": 383
+    ]
   },
   {
     "Title": "Straight Street",
+    "HasRealBook": false,
     "Composer": "John Coltrane",
     "Key": "Ebmin",
     "Rhythm": "Up Tempo Swing",
@@ -33968,6 +34053,7 @@
   },
   {
     "Title": "Subconscious Lee",
+    "HasRealBook": false,
     "Composer": "Lee Konitz",
     "Rhythm": "Medium Up Swing",
     "TimeSignature": "4/4",
@@ -34038,11 +34124,11 @@
           "Chords": "Cm7|Dm7b5,G7b9b13|Cm7|G7b9b13|Cm7|Cm7|Dm7b5|G7b9b13|Cm7|Gb7#11|Fm7|Eb7|Dm7b5|G7b9b13|Ab7#11|G7b9b13"
         }
       }
-    ],
-    "RealBookPage": 384
+    ]
   },
   {
     "Title": "Summer Band Camp",
+    "HasRealBook": false,
     "Composer": "Mick Goodrick",
     "Rhythm": "Even 8ths",
     "TimeSignature": "4/4",
@@ -34155,6 +34241,7 @@
   },
   {
     "Title": "Summer Serenade",
+    "RealBookSlug": "summer-serenade-benny-carter",
     "Composer": "Benny Carter",
     "Key": "Db",
     "Rhythm": "Bossa Nova",
@@ -34187,6 +34274,7 @@
   },
   {
     "Title": "Summer Wind, The",
+    "HasRealBook": false,
     "Composer": "Meyer-Mercer",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -34228,6 +34316,7 @@
   },
   {
     "Title": "Sun down",
+    "HasRealBook": false,
     "Composer": "Wes Montgomery",
     "Key": "A",
     "Rhythm": "Medium Swing",
@@ -34263,6 +34352,7 @@
   },
   {
     "Title": "Sunshower",
+    "HasRealBook": false,
     "Composer": "Kenny Barron",
     "Key": "Amin",
     "Rhythm": "Bossa Nova",
@@ -34304,6 +34394,7 @@
   },
   {
     "Title": "Surrey With The Fringe On The Top",
+    "RealBookSlug": "the-surrey-with-the-fringe-on-top",
     "Composer": "Richard Rodgers",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -34334,8 +34425,7 @@
           "Chords": "Dm7,G7|Cm7,F7|Dm7,G7|Cm7,F7|Dm7,G7|Cm7,F7|Bb6|Bb6"
         }
       }
-    ],
-    "RealBookPage": 390
+    ]
   },
   {
     "Title": "Sway",
@@ -34374,6 +34464,7 @@
   },
   {
     "Title": "Sweeping Up",
+    "HasRealBook": false,
     "Composer": "Steve Swallow",
     "Key": "G",
     "Rhythm": "Ballad",
@@ -34416,6 +34507,7 @@
   },
   {
     "Title": "Sweet Georgia Bright",
+    "HasRealBook": false,
     "Composer": "Charles Lloyd",
     "Rhythm": "Medium Up Swing",
     "TimeSignature": "4/4",
@@ -34426,8 +34518,7 @@
           "Chords": "C7|C7|Bb7|Bb7|C7|C7|Bb7|Bb7|Eb7|Eb7|Eb7|Eb7|D7|Db7|C7|C7"
         }
       }
-    ],
-    "RealBookPage": 392
+    ]
   },
   {
     "Title": "Sweet Georgia Brown",
@@ -34544,6 +34635,7 @@
   },
   {
     "Title": "Swinging At The Haven",
+    "HasRealBook": false,
     "Composer": "Ellis Marsalis",
     "Key": "F",
     "Rhythm": "Up Tempo Swing",
@@ -34573,6 +34665,7 @@
   },
   {
     "Title": "Swinging Shepherd Blues, The",
+    "RealBookSlug": "swinging-shepherd-blues",
     "Composer": "Koffman-Roberts-Jacobson",
     "Key": "Bb",
     "Rhythm": "Slow Swing",
@@ -34588,6 +34681,7 @@
   },
   {
     "Title": "Tadd's Delight",
+    "HasRealBook": false,
     "Composer": "Tadd Dameron",
     "Key": "Ab",
     "Rhythm": "Medium Up Swing",
@@ -34644,8 +34738,7 @@
           "Chords": "Ebm,Bbm7|Ebm,Bbm7|Ebm,Bbm7|Ebm,Bbm7|Ebm,Bbm7|Ebm,Bbm7|Ebm,Bbm7|Ebm,Bbm7"
         }
       }
-    ],
-    "RealBookPage": 394
+    ]
   },
   {
     "Title": "Take The A Train",
@@ -34679,8 +34772,7 @@
           "Chords": "C6|C6|D7#11|D7#11|Dm7|G7|C6|Dm7,G7"
         }
       }
-    ],
-    "RealBookPage": 395
+    ]
   },
   {
     "Title": "Taking A Chance On Love",
@@ -34752,6 +34844,7 @@
   },
   {
     "Title": "Tautology",
+    "HasRealBook": false,
     "Composer": "Lee Konitz",
     "Key": "F",
     "Rhythm": "Up Tempo Swing",
@@ -34904,8 +34997,7 @@
           "Chords": "Bmaj7,Gmaj7|Emaj7,Cmaj7#11"
         }
       }
-    ],
-    "RealBookPage": 399
+    ]
   },
   {
     "Title": "Tempus Fugit",
@@ -35015,8 +35107,7 @@
           "Chords": "Gm7,C7|F6|F6,F#07|Gm7,C7,F6,|F#07,Gm7|A07,Bb6|Gm7,C7|F6,D7b9"
         }
       }
-    ],
-    "RealBookPage": 396
+    ]
   },
   {
     "Title": "That Old Feeling",
@@ -35040,6 +35131,7 @@
   },
   {
     "Title": "That Ole Devil Called Love",
+    "HasRealBook": false,
     "Composer": "Doris Fisher",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -35110,6 +35202,7 @@
   },
   {
     "Title": "That's Amore (That's Love)",
+    "RealBookSlug": "thats-amore",
     "Composer": "Warren-Brooks",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -35127,8 +35220,7 @@
           "Chords": "Bb|Bbmaj7|Bb6|Db07|Cm7|F7|Cm7|F7|Cm7|F7|Cm7|F7|Bbmaj7|Bb6|Cm7|F7"
         }
       }
-    ],
-    "RealBookPage": 401
+    ]
   },
   {
     "Title": "That's Life",
@@ -35165,6 +35257,7 @@
   },
   {
     "Title": "Thelonious",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -35233,6 +35326,7 @@
   },
   {
     "Title": "Theme From Family Guy",
+    "HasRealBook": false,
     "Composer": "Murphy-MacFarlane-Zuckerman",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -35314,8 +35408,7 @@
           "Chords": "Bbmaj7|Eb7|Ab7#11|G7|C7|Cm7,F7|Bb6|Cm7,F7"
         }
       }
-    ],
-    "RealBookPage": 403
+    ]
   },
   {
     "Title": "There Will Never Be Another You",
@@ -35348,8 +35441,7 @@
           "Chords": "Abmaj7|Db7#11|Ebmaj7|Am7b5,D7|Ebmaj7,Ab7|Gm7,C7|Fm7,Bb7|Eb6,Bb7"
         }
       }
-    ],
-    "RealBookPage": 404
+    ]
   },
   {
     "Title": "There'll Be Some Changes Made",
@@ -35370,11 +35462,11 @@
           "Chords": "G7|G7|C7|C7|D7|G7|C7,F7|Bb6,G7|C7,F7|Bb6,,A7,Ab7"
         }
       }
-    ],
-    "RealBookPage": 405
+    ]
   },
   {
     "Title": "There's A Lull In My Life",
+    "HasRealBook": false,
     "Composer": "Harry Revel",
     "Key": "F",
     "Rhythm": "Ballad",
@@ -35600,8 +35692,7 @@
           "Chords": "Am7|D7|Gmaj7|Em7|Am7|D7|Gmaj7,F7#11|E7|Am7|D7|Gmaj7,Am7|Bm7,E7|Am7|D7|G6|G6"
         }
       }
-    ],
-    "RealBookPage": 406
+    ]
   },
   {
     "Title": "They Say It's Wonderful",
@@ -35689,6 +35780,7 @@
   },
   {
     "Title": "Think Of One",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -35713,8 +35805,7 @@
           "Chords": "F,B9b5|Dm7,Eb9|Ab13,Db7|Gb13|F,B9b5|Dm7,Eb9|Ab7,Db7|Gb7"
         }
       }
-    ],
-    "RealBookPage": 407
+    ]
   },
   {
     "Title": "This Can't Be Love",
@@ -35941,6 +36032,7 @@
   },
   {
     "Title": "This Year's Kisses",
+    "HasRealBook": false,
     "Composer": "Irving Berlin",
     "Key": "G",
     "Rhythm": "Medium Swing",
@@ -36005,11 +36097,11 @@
           "Chords": "Gm7,C7|Fm7,Bb7|Db7#11|C7|Fm7|Bb7|Eb6|Eb6"
         }
       }
-    ],
-    "RealBookPage": 408
+    ]
   },
   {
     "Title": "Three Flowers",
+    "HasRealBook": false,
     "Composer": "McCoy Tyner",
     "Key": "Eb",
     "Rhythm": "Waltz",
@@ -36039,8 +36131,7 @@
           "Chords": "Ebmaj7"
         }
       }
-    ],
-    "RealBookPage": 409
+    ]
   },
   {
     "Title": "Three Little Words",
@@ -36261,8 +36352,7 @@
           "Chords": "Bm9|Cmaj7#11|Fmaj7#11|Em9|Am9,Dm9|Gm9|Ebmaj7#11|Abmaj7#11|Am9|Dm9|Gm9|Cm9|Fm11|Em9|Bm9|Bm9|Ebm9|Am9|Cm9|F#m9|Bm9|Gm9|Ebmaj7#11|Dm7|Cm9|Cm9"
         }
       }
-    ],
-    "RealBookPage": 410
+    ]
   },
   {
     "Title": "Tin Tin Deo",
@@ -36335,6 +36425,7 @@
   },
   {
     "Title": "Tippin'",
+    "HasRealBook": false,
     "Composer": "Horace Silver",
     "Key": "Bb",
     "Rhythm": "Medium Up Swing",
@@ -36474,6 +36565,7 @@
   },
   {
     "Title": "Tonight I Shall Sleep",
+    "HasRealBook": false,
     "Composer": "Ellington-Mercer",
     "Key": "Db",
     "Rhythm": "Ballad",
@@ -36507,6 +36599,7 @@
   },
   {
     "Title": "Tonight You Belong To Me",
+    "HasRealBook": false,
     "Composer": "Rose-David",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -36694,8 +36787,7 @@
           "Chords": "Dm|Bb7,A7|Dm|Bb7,A7|Dm|Bb7,A7|Dm|Dm"
         }
       }
-    ],
-    "RealBookPage": 412
+    ]
   },
   {
     "Title": "Touch Of Your Lips, The",
@@ -36731,6 +36823,7 @@
   },
   {
     "Title": "Tour De Force",
+    "HasRealBook": false,
     "Composer": "Dizzy Gillespie",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -36762,11 +36855,11 @@
           "Chords": "Dm7b5,Dbm7|Cm7,Bm7|Bbm7,Eb7|Cm7,Bm7|Dm7b5,Dm7|Cm7,Bm7|Bbm7,Eb7|Ab6"
         }
       }
-    ],
-    "RealBookPage": 413
+    ]
   },
   {
     "Title": "Toy Tune",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -36802,6 +36895,7 @@
   },
   {
     "Title": "Toys",
+    "HasRealBook": false,
     "Composer": "Herbie Hancock",
     "Key": "Dmin",
     "Rhythm": "Medium Swing",
@@ -36823,6 +36917,7 @@
   },
   {
     "Title": "Training",
+    "HasRealBook": false,
     "Composer": "Michel Petrucciani",
     "Key": "Ab",
     "Rhythm": "Medium Swing",
@@ -36864,6 +36959,7 @@
   },
   {
     "Title": "Travels",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "G",
     "Rhythm": "Even 8ths",
@@ -36950,6 +37046,7 @@
   },
   {
     "Title": "Trinkle Tinkle",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -36995,8 +37092,7 @@
           "Chords": "Amaj7|Amaj7|Am7|D7|Amaj7|Amaj7|Em7|A7|Dmaj7|G7|C#m7,F#7|B7|Bm7|E7|Am7,D7|Am7,D7|Am7,D7|Am7,D7"
         }
       }
-    ],
-    "RealBookPage": 414
+    ]
   },
   {
     "Title": "Troubled Waters",
@@ -37115,11 +37211,11 @@
           "Chords": "B7#5|Em7,Bb7#11|A7#5|Dm7,Ab7#11|G7#5|Cm7,Eb9|Abmaj7,C7b9|Fm9|Dm7b5,G7#5#9|Cm7,Eb7sus|Abmaj7,G7b9|Cmaj7,F#7#11|Bm7b5,E13|Am|Ab7sus,Ab13b9|C#m7,F#7"
         }
       }
-    ],
-    "RealBookPage": 416
+    ]
   },
   {
     "Title": "Turnaround",
+    "RealBookSlug": "turn-around",
     "Composer": "Ornette Coleman",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -37155,6 +37251,7 @@
   },
   {
     "Title": "Twisted Blues",
+    "HasRealBook": false,
     "Composer": "Wes Montgomery",
     "Key": "Db",
     "Rhythm": "Medium Up Swing",
@@ -37171,8 +37268,7 @@
           "Chords": "Bbm7,Eb7|A7,D7|Db7#9"
         }
       }
-    ],
-    "RealBookPage": 417
+    ]
   },
   {
     "Title": "Two For The Road",
@@ -37208,6 +37304,7 @@
   },
   {
     "Title": "Two Not One",
+    "HasRealBook": false,
     "Composer": "Lennie Tristano",
     "Key": "Ab",
     "Rhythm": "Up Tempo Swing",
@@ -37271,6 +37368,7 @@
   },
   {
     "Title": "Ugly Beauty",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Db",
     "Rhythm": "Waltz",
@@ -37435,6 +37533,7 @@
   },
   {
     "Title": "United",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Key": "F",
     "Rhythm": "Waltz",
@@ -37457,6 +37556,7 @@
   },
   {
     "Title": "Unity Village",
+    "HasRealBook": false,
     "Composer": "Pat Metheny",
     "Key": "Amin",
     "Rhythm": "Ballad",
@@ -37480,11 +37580,11 @@
           "Chords": "C/D|G/D|Eb/D|Bb/D|Bb,C/Bb|F/A|B/F#,E|E7sus"
         }
       }
-    ],
-    "RealBookPage": 421
+    ]
   },
   {
     "Title": "Unrequited",
+    "HasRealBook": false,
     "Composer": "Brad Mehldau",
     "Rhythm": "Even 8ths",
     "TimeSignature": "4/4",
@@ -37540,11 +37640,11 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 422
+    ]
   },
   {
     "Title": "Up With The Lark",
+    "HasRealBook": false,
     "Composer": "Jerome Kern",
     "Rhythm": "Medium Swing",
     "TimeSignature": "3/4",
@@ -37614,8 +37714,7 @@
           "Chords": "Fm7b5|Bb7b9|Ebm7|Ab7|Db07|Db6|Db07|Db6"
         }
       }
-    ],
-    "RealBookPage": 423
+    ]
   },
   {
     "Title": "Valse Hot",
@@ -37629,8 +37728,7 @@
           "Chords": "Abmaj7|Dbmaj7|Cm7|F7|Bbm7|Eb7|Abmaj7|F7|Bbm7|Dbm6|Cm7|F7|Bbm7|Eb7|Abmaj7|Eb7"
         }
       }
-    ],
-    "RealBookPage": 424
+    ]
   },
   {
     "Title": "Very Early",
@@ -37656,8 +37754,7 @@
           "Chords": "Dm7,Em7|Fmaj7,G7|Cmaj7,Abmaj7|Bbmaj7,Gmaj7|Bmaj7|Bmaj7"
         }
       }
-    ],
-    "RealBookPage": 425
+    ]
   },
   {
     "Title": "Very Thought Of You, The",
@@ -37750,8 +37847,7 @@
           "Chords": "Fmaj7|Bbm7,Eb7|Dm7b5,Bb7#11|Amaj7|Am7|Fm7,Bb7|Em7b5,Eb7#11|Dm7,Db7#5|Cm7,F7|Bbmaj7|E7#5,A7#5|Dm7|Gm7,C7"
         }
       }
-    ],
-    "RealBookPage": 426
+    ]
   },
   {
     "Title": "Voyage",
@@ -37827,11 +37923,11 @@
           "Chords": "Eb/G|Gb07|Bb7/F|E07|Fm7|Bb7|Eb6|Eb6"
         }
       }
-    ],
-    "RealBookPage": 427
+    ]
   },
   {
     "Title": "Walk Tall",
+    "HasRealBook": false,
     "Composer": "Cannonball Adderley",
     "Rhythm": "Funk",
     "TimeSignature": "2/4",
@@ -37986,8 +38082,7 @@
           "Chords": "Fmaj7/A|Dm7|Gm7|C7|A7/G|D7/F#|G7/F|C7/E|F7/Eb|Bb6/D|Gm7b5/Db|C7|Am7|Dm7|Bm7|E7|Am7|F7|Bbmaj7|A7alt|Dm7|Dm7|G7|G#07|Am7/C|Ab07/C|Gm7/C|C7|F6|Dm7|Gm7|C7"
         }
       }
-    ],
-    "RealBookPage": 429
+    ]
   },
   {
     "Title": "Warm Valley",
@@ -38100,8 +38195,7 @@
           "Chords": "Dmaj7|Bb07|Am7|D7b9|Gmaj7|Gm6|F#13,F#7b13|B9,B7b9|E9|Bb7,A7|Dm7,G7|Dm7,G7"
         }
       }
-    ],
-    "RealBookPage": 428
+    ]
   },
   {
     "Title": "Way You Look Tonight, The",
@@ -38138,6 +38232,7 @@
   },
   {
     "Title": "Wayne's Thang",
+    "HasRealBook": false,
     "Composer": "Kenny Garrett",
     "Key": "Emin",
     "Rhythm": "Medium Up Swing",
@@ -38159,6 +38254,7 @@
   },
   {
     "Title": "We See",
+    "HasRealBook": false,
     "Composer": "Thelonious Monk",
     "Key": "Bb",
     "Rhythm": "Medium Up Swing",
@@ -38231,8 +38327,7 @@
           "Chords": "C6,C6,Ab7,|Dm7,G7|Am7|D7#11|Bbm7,Eb7|Abmaj7,Dbmaj7|Dm7b5,G7|C6,,Dm7,G7"
         }
       }
-    ],
-    "RealBookPage": 431
+    ]
   },
   {
     "Title": "Webb City",
@@ -38295,8 +38390,7 @@
           "Chords": "F6|Gb7|F6|Gb7|F6|Gb7|F6|F6"
         }
       }
-    ],
-    "RealBookPage": 432
+    ]
   },
   {
     "Title": "Wendy",
@@ -38345,11 +38439,11 @@
           "Chords": "Bb7|Ab7|Bb7|Bm7,E7|Eb7|Ebm7,Ab7|Dm7,G7|C#m7,F#7|Cm7|Cm7,F7|Bbmaj7,Db7|Gbmaj7,F7"
         }
       }
-    ],
-    "RealBookPage": 433
+    ]
   },
   {
     "Title": "What A Difference A Day Made",
+    "RealBookSlug": "what-a-diffrence-a-day-made",
     "Composer": "Maria Grever",
     "Key": "F",
     "Rhythm": "Ballad",
@@ -38627,11 +38721,11 @@
           "Chords": "Ebmaj7,A7#11|Abmaj7,D7|Gm7,C7#9|Fm7,Bb7(Db7)|Ebmaj7(Gm7),C7|Fm7,Bb7|Eb6|Fm7,Bb7"
         }
       }
-    ],
-    "RealBookPage": 436
+    ]
   },
   {
     "Title": "When It Rains",
+    "HasRealBook": false,
     "Composer": "Brad Mehldau",
     "Key": "B",
     "Rhythm": "Even 8ths",
@@ -38646,6 +38740,7 @@
   },
   {
     "Title": "When It's Sleepy Time Down South",
+    "RealBookSlug": "sleepy-time-down-south",
     "Composer": "Traditional",
     "Rhythm": "Medium Swing",
     "TimeSignature": "4/4",
@@ -38746,11 +38841,11 @@
           "Chords": "Gm7,C7|Bbm7,Eb7|Fmaj7,Gm7|Am7,D7|Bm7b5,,Bbm7,Eb7|Fmaj7/A,,Abm7,Db7|Gm7,C7|Fmaj7"
         }
       }
-    ],
-    "RealBookPage": 437
+    ]
   },
   {
     "Title": "When The Saints Go Marching In",
+    "HasRealBook": false,
     "Composer": "Traditional",
     "Key": "F",
     "Rhythm": "Medium Swing",
@@ -38829,11 +38924,11 @@
           "Chords": "Cmaj7,A7b13|Dm7|G7|C6,F7|Em7,Eb07|Dm7,G7|Dm7,G7|C6"
         }
       }
-    ],
-    "RealBookPage": 438
+    ]
   },
   {
     "Title": "When You're Smilin'",
+    "RealBookSlug": "when-youre-smiling",
     "Composer": "Shay - Fisher - Goodwin",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -39158,8 +39253,7 @@
           "Chords": "Ebmaj7,Cm7|Abm7,A7#9|D7b9sus|D7b9sus|Bbmaj7|Abm7,A7#9|D7#9|D7#9|G7b9sus|Cm7,F13|Bbmaj7#5,Bbm11|Bbm11,Eb13|Abmaj7,Dbmaj7|Abm7,Eb7#11|D7#9|D7#9"
         }
       }
-    ],
-    "RealBookPage": 441
+    ]
   },
   {
     "Title": "Will You Still Be Mine?",
@@ -39256,11 +39350,11 @@
           "Chords": "Bmaj7|Bmaj7|C#m7/B|C#m7/B"
         }
       }
-    ],
-    "RealBookPage": 440
+    ]
   },
   {
     "Title": "Witch Hunt",
+    "HasRealBook": false,
     "Composer": "Wayne Shorter",
     "Key": "Cmin",
     "Rhythm": "Slow Swing",
@@ -39271,8 +39365,7 @@
           "Chords": "Cm7|Cm7|Cm7|Cm7|Cm7|Cm7|Cm7|Cm7|Eb7|Eb7|Eb7|Eb7|Cm7|Cm7|Cm7|Cm7|Gbmaj7|F7|Emaj7,Eb7|Eb7|Abm7|A/Ab|Abm7|G7b9b13"
         }
       }
-    ],
-    "RealBookPage": 443
+    ]
   },
   {
     "Title": "Witchcraft",
@@ -39400,6 +39493,7 @@
   },
   {
     "Title": "Without A Song (Joe Henderson Changes)",
+    "RealBookSlug": "without-a-song",
     "Composer": "Vincent Youmans",
     "Key": "Eb",
     "Rhythm": "Up Tempo Swing",
@@ -39459,8 +39553,7 @@
           "Chords": "Gm7b5|C7b9|Fm7b5|Bb7b9|Ebm7b5|Ab7b9|Dbmaj7|Dbmaj7"
         }
       }
-    ],
-    "RealBookPage": 447
+    ]
   },
   {
     "Title": "Work Song",
@@ -39518,6 +39611,7 @@
   },
   {
     "Title": "Wow",
+    "HasRealBook": false,
     "Composer": "Lennie Tristano",
     "Key": "F",
     "Rhythm": "Up Tempo Swing",
@@ -39637,11 +39731,11 @@
           "Chords": "Am7b5|Am7b5|D7b9|D7b9|Gm7|Gm7|C7|C7|Fm7|Fm7|Bb7|Bb7|Ebmaj7|Ebmaj7|Am7|D7"
         }
       }
-    ],
-    "RealBookPage": 449
+    ]
   },
   {
     "Title": "Yesterday's Gardenias",
+    "HasRealBook": false,
     "Composer": "Robertson Mysels",
     "Key": "Bb",
     "Rhythm": "Medium Swing",
@@ -39691,8 +39785,7 @@
           "Chords": "Dm|Em7b5,A7b9|Dm|Em7b5,A7b9|Dm,Dm/maj7/C#|Dm7/C|Bm7b5|E7|A7#5|D9|G13|C9|F13|Bbmaj7|Em7b5|A7b9"
         }
       }
-    ],
-    "RealBookPage": 451
+    ]
   },
   {
     "Title": "You And The Night And The Music",
@@ -39753,8 +39846,7 @@
           "Chords": "Dm7,G7|Em7,A7b9|Dm7,G7b9|Cmaj7,,Gm7,C7|Fmaj7,Bb7|C6/E,Am7|D7,G7|C6,,Em7,A7"
         }
       }
-    ],
-    "RealBookPage": 452
+    ]
   },
   {
     "Title": "You Better Go Now",
@@ -39785,6 +39877,7 @@
   },
   {
     "Title": "You Better Leave It Alone",
+    "HasRealBook": false,
     "Composer": "Clifford Jordan",
     "Key": "Bb",
     "Rhythm": "Medium Up Swing",
@@ -39838,8 +39931,7 @@
           "Chords": "Bbm7|Eb7|Ab7,G7|Gb7,F7|Bb7|Eb7|Ab6,F7|Bbm7,Eb7"
         }
       }
-    ],
-    "RealBookPage": 455
+    ]
   },
   {
     "Title": "You Can Depend On Me",
@@ -39936,8 +40028,7 @@
           "Chords": "Fm7|Db7,C7b9|Fm7,C7b9|Db7|Gm7b5,C7b9|Fm7,E7,Ebm7,D7|Db7,C7b9|Fm6"
         }
       }
-    ],
-    "RealBookPage": 456
+    ]
   },
   {
     "Title": "You Go To My Head",
@@ -40146,8 +40237,7 @@
           "Chords": "Eb6,E07|Fm7,Bb7|Gm7,Gb07|Fm7,Bb7|Bbm7,Eb7|Abmaj7,Db7|Gm7,C7,Fm7,Bb7|Eb6,,Fm7,Bb7"
         }
       }
-    ],
-    "RealBookPage": 457
+    ]
   },
   {
     "Title": "You Turned The Tables on Me",
@@ -40172,6 +40262,7 @@
   },
   {
     "Title": "You Won't Forget Me",
+    "HasRealBook": false,
     "Composer": "Goell-Spielman",
     "Key": "Bbmin",
     "Rhythm": "Ballad",
@@ -40273,6 +40364,7 @@
   },
   {
     "Title": "You're Everything",
+    "HasRealBook": false,
     "Composer": "Chick Corea",
     "Key": "A",
     "Rhythm": "Bossa Nova",
@@ -40306,6 +40398,7 @@
   },
   {
     "Title": "You're Laughing At Me",
+    "HasRealBook": false,
     "Composer": "Irving Berlin",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -40358,6 +40451,7 @@
   },
   {
     "Title": "You're My Thrill",
+    "HasRealBook": false,
     "Composer": "Jay Gorney",
     "Key": "A",
     "Rhythm": "Medium Swing",
@@ -40386,6 +40480,7 @@
   },
   {
     "Title": "You're Nobody Till Somebody Loves You",
+    "HasRealBook": false,
     "Composer": "Morgan-Stock-Cavanaugh",
     "Key": "Eb",
     "Rhythm": "Medium Swing",
@@ -40415,8 +40510,7 @@
           "Chords": "Abmaj7|A07|Ebmaj7/Bb,Gm7|C7|Fm7|Fm7,Bb7|Eb6|Fm7,Bb7"
         }
       }
-    ],
-    "RealBookPage": 459
+    ]
   },
   {
     "Title": "You're The Top",
@@ -40550,8 +40644,7 @@
           }
         ]
       }
-    ],
-    "RealBookPage": 458
+    ]
   },
   {
     "Title": "Yours Is My Heart Alone",
@@ -40625,6 +40718,7 @@
   },
   {
     "Title": "Zingaro (Retrato Em Branco E Preto)",
+    "RealBookSlug": "retrato-em-branco-e-preto",
     "Composer": "Antonio-Carlos Jobim",
     "Key": "Gmin",
     "Rhythm": "Bossa Nova",
@@ -40659,6 +40753,7 @@
   },
   {
     "Title": "Zoltan",
+    "HasRealBook": false,
     "Composer": "Woody Shaw",
     "Rhythm": "Latin",
     "TimeSignature": "4/4",

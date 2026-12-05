@@ -2,21 +2,21 @@ import type { ExternalPathString } from 'expo-router';
 import { useRouter } from 'expo-router';
 import { Button } from '@/components/ui';
 import { MusicFile } from '@/components/ui/icons';
-import { getRealBookViewerUrl } from '../realbook';
+import { getRealBookScoreUrl } from '../realbook';
 
 type RealBookButtonProps = {
   title: string;
-  originalKey?: string;
-  currentKey?: string;
+  currentKey: string;
+  realBookSlug?: string;
   className?: string;
 };
 
-export function RealBookButton({ title, originalKey = 'C', currentKey = originalKey, className }: RealBookButtonProps) {
+export function RealBookButton({ title, currentKey, realBookSlug, className }: RealBookButtonProps) {
   const router = useRouter();
-  const viewerUrl = getRealBookViewerUrl(title, originalKey, currentKey);
+  const scoreUrl = getRealBookScoreUrl(title, realBookSlug);
   const routePath = title.trim() ? '/standards/realbook' as ExternalPathString : undefined;
 
-  if (!routePath || !viewerUrl)
+  if (!routePath || !scoreUrl)
     return null;
 
   return (
@@ -25,13 +25,13 @@ export function RealBookButton({ title, originalKey = 'C', currentKey = original
       accessibilityLabel="Open Real Book page"
       variant="secondary"
       size="icon"
-      hitSlop={8}
+      hitSlop={{ top: 12, bottom: 12, left: 4, right: 12 }}
       className={`my-0 size-7 ${className ?? ''}`}
       onPress={(event) => {
         event.stopPropagation();
         router.push({
           pathname: routePath,
-          params: { title, originalKey, currentKey },
+          params: { title, currentKey, realBookSlug },
         });
       }}
     >

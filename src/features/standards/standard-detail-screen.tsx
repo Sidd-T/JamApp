@@ -3,8 +3,7 @@ import * as React from 'react';
 import { Pressable, ScrollView, View } from 'react-native';
 import Animated, { FadeInUp, FadeOutUp, LinearTransition } from 'react-native-reanimated';
 
-import { FocusAwareStatusBar, Text } from '@/components/ui';
-import { Settings } from '@/components/ui/icons';
+import { Button, FocusAwareStatusBar, Text } from '@/components/ui';
 import { useThemeConfig } from '@/components/ui/use-theme-config';
 import { useJamsStore } from '@/features/jams/use-jams-store';
 import { useImmersiveMode } from '@/lib/hooks/use-is-immersive';
@@ -42,24 +41,28 @@ export function StandardDetailScreen() {
           >
             {standard.Title}
           </Text>
-          <RealBookButton
-            title={standard.Title}
-            originalKey={standard.Key ?? 'C'}
-            currentKey={currentKey}
-            className="ml-2"
-          />
+          {standard.HasRealBook !== false && (
+            <RealBookButton
+              title={standard.Title}
+              currentKey={currentKey}
+              realBookSlug={standard.RealBookSlug}
+              className="ml-2"
+            />
+          )}
         </View>
       ),
       headerRight: () => (
-        <Pressable
+        <Button
+          label={currentKey}
+          variant="secondary"
+          size="sm"
+          className="my-0 mr-3"
+          hitSlop={12}
           onPress={() => setIsTransposePopupVisible(visible => !visible)}
           accessibilityRole="button"
-          accessibilityLabel="Transpose settings"
+          accessibilityLabel={`Transpose settings, current key ${currentKey}`}
           accessibilityState={{ expanded: isTransposePopupVisible }}
-          className="mr-3"
-        >
-          <Settings color={theme.colors.text} width={22} height={22} />
-        </Pressable>
+        />
       ),
     });
   }, [currentKey, isTransposePopupVisible, navigation, standard, theme.colors.text]);
