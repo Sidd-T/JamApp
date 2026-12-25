@@ -1,5 +1,6 @@
 import type { ExternalPathString } from 'expo-router';
 import { useRouter } from 'expo-router';
+import { Platform } from 'react-native';
 import { Button } from '@/components/ui';
 import { MusicFile } from '@/components/ui/icons';
 import { getRealBookScoreUrl } from '../realbook';
@@ -26,9 +27,14 @@ export function RealBookButton({ title, currentKey, realBookSlug, className }: R
       variant="secondary"
       size="icon"
       hitSlop={{ top: 12, bottom: 12, left: 4, right: 12 }}
-      className={`my-0 size-7 ${className ?? ''}`}
+      className={`my-0 size-7 ${Platform.OS === 'web' ? 'shrink-0 p-0' : ''} ${className ?? ''}`}
       onPress={(event) => {
         event.stopPropagation();
+        if (Platform.OS === 'web') {
+          window.open(scoreUrl, '_blank', 'noopener,noreferrer');
+          return;
+        }
+
         router.push({
           pathname: routePath,
           params: { title, currentKey, realBookSlug },
