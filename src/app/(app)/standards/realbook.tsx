@@ -52,7 +52,7 @@ function createRealBookWebViewScript(targetKey: string) {
       if (!parent) break;
 
       for (const sibling of parent.children) {
-        if (sibling !== element) {
+        if (sibling !== element && !sibling.matches('.rb-pagenav')) {
           sibling.style.setProperty('display', 'none', 'important');
         }
       }
